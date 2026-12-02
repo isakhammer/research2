@@ -132,6 +132,72 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{kunnskapsdepartementet2025matematikkT}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
+           family={{Kunnskapsdepartementet}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsdirektoratet}%
+      }
+      \strng{namehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{fullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{bibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorbibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authornamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorfullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Læreplan i matematikk fellesfag vg1 teoretisk (matematikk T) (MAT09-02)}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob
+      \endverb
+    \endentry
+    \entry{kunnskapsdepartementet2026matematikk}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
+           family={{Kunnskapsdepartementet}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsdirektoratet}%
+      }
+      \strng{namehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{fullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{bibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorbibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authornamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorfullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Læreplan i matematikk 1.–10. trinn (MAT01-06)}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
+      \endverb
+    \endentry
     \entry{lynum2015matte}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c7ff1cb4ff8e98cc69e10467be4b979a}{%
@@ -208,6 +274,47 @@
       \field{series}{Uddannelsesstyrelsens temahæfteserie}
       \field{title}{Kompetencer og matematiklæring: Ideer og inspiration til udvikling af matematikundervisning i Danmark}
       \field{year}{2002}
+    \endentry
+    \entry{nosrati2015sentrale}{online}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=314e047e09e0fdc3dd5ae18c3179470e}{%
+           family={Nosrati},
+           familyi={N\bibinitperiod},
+           given={Mona},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c0537094a982c7308643db28c50601f}{%
+           family={Wæge},
+           familyi={W\bibinitperiod},
+           given={Kjersti},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Matematikksenteret}%
+      }
+      \strng{namehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{fullhash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{bibnamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authorbibnamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authornamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authorfullhash}{fa7687a589e2853de94faf3f1cc40b01}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sentrale kjennetegn på god læring og undervisning i matematikk}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
+      \verb{url}
+      \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
     \endentry
     \entry{skaalvik2021skolen}{book}{}
       \name{author}{2}{}{%
@@ -398,6 +505,72 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{kunnskapsdepartementet2025matematikkT}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
+           family={{Kunnskapsdepartementet}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsdirektoratet}%
+      }
+      \strng{namehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{fullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{bibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorbibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authornamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorfullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Læreplan i matematikk fellesfag vg1 teoretisk (matematikk T) (MAT09-02)}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob
+      \endverb
+    \endentry
+    \entry{kunnskapsdepartementet2026matematikk}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
+           family={{Kunnskapsdepartementet}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsdirektoratet}%
+      }
+      \strng{namehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{fullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{bibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorbibnamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authornamehash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \strng{authorfullhash}{149ff3352b2b93f4d6b668bbfdfc16f4}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Læreplan i matematikk 1.–10. trinn (MAT01-06)}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
+      \endverb
+    \endentry
     \entry{lynum2015matte}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c7ff1cb4ff8e98cc69e10467be4b979a}{%
@@ -474,6 +647,47 @@
       \field{series}{Uddannelsesstyrelsens temahæfteserie}
       \field{title}{Kompetencer og matematiklæring: Ideer og inspiration til udvikling af matematikundervisning i Danmark}
       \field{year}{2002}
+    \endentry
+    \entry{nosrati2015sentrale}{online}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=314e047e09e0fdc3dd5ae18c3179470e}{%
+           family={Nosrati},
+           familyi={N\bibinitperiod},
+           given={Mona},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c0537094a982c7308643db28c50601f}{%
+           family={Wæge},
+           familyi={W\bibinitperiod},
+           given={Kjersti},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Matematikksenteret}%
+      }
+      \strng{namehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{fullhash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{bibnamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authorbibnamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authornamehash}{fa7687a589e2853de94faf3f1cc40b01}
+      \strng{authorfullhash}{fa7687a589e2853de94faf3f1cc40b01}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sentrale kjennetegn på god læring og undervisning i matematikk}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
+      \verb{url}
+      \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
     \endentry
     \entry{skaalvik2021skolen}{book}{}
       \name{author}{2}{}{%
