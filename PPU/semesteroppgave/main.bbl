@@ -390,6 +390,80 @@
       \verb 10.1017/CBO9781139173698
       \endverb
     \endentry
+    \entry{udir2025dybdelaering}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8dda77c7ea44b29934899fbfacc9b422}{%
+           family={{Utdanningsdirektoratet}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{fullhash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{bibnamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authorbibnamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authornamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authorfullhash}{8dda77c7ea44b29934899fbfacc9b422}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{2}
+      \field{month}{7}
+      \field{title}{Dybdelæring}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+    \endentry
+    \entry{aaslund2026matematikkfagets}{online}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f0e87bc368c4be20b0ccc992fb24d977}{%
+           family={Aaslund},
+           familyi={A\bibinitperiod},
+           given={Marianne\bibnamedelima Akselsdatter},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bcb5a9a554cfac578d94c1c4f50dcb34}{%
+           family={Gomnæs},
+           familyi={G\bibinitperiod},
+           given={Ulf\bibnamedelima Tore},
+           giveni={U\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsforskning.no}%
+      }
+      \strng{namehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{fullhash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{bibnamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authorbibnamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authornamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authorfullhash}{07a943f825e47f4bd51b904046ebb39f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{18}
+      \field{month}{3}
+      \field{title}{Matematikkfagets utfordringer: Er dybdelæring svaret for alle?}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://utdanningsforskning.no/artikler/2026/matematikkfagets-utfordringer-er-dybdelaring-svaret-for-alle/
+      \endverb
+      \verb{url}
+      \verb https://utdanningsforskning.no/artikler/2026/matematikkfagets-utfordringer-er-dybdelaring-svaret-for-alle/
+      \endverb
+    \endentry
   \enddatalist
   \datalist[entry]{apa/global//global/global}
     \entry{BallThamesPhelps2008}{article}{}
@@ -761,6 +835,80 @@
       \field{year}{1988}
       \verb{doi}
       \verb 10.1017/CBO9781139173698
+      \endverb
+    \endentry
+    \entry{udir2025dybdelaering}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8dda77c7ea44b29934899fbfacc9b422}{%
+           family={{Utdanningsdirektoratet}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{fullhash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{bibnamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authorbibnamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authornamehash}{8dda77c7ea44b29934899fbfacc9b422}
+      \strng{authorfullhash}{8dda77c7ea44b29934899fbfacc9b422}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{2}
+      \field{month}{7}
+      \field{title}{Dybdelæring}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+      \verb{url}
+      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+    \endentry
+    \entry{aaslund2026matematikkfagets}{online}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f0e87bc368c4be20b0ccc992fb24d977}{%
+           family={Aaslund},
+           familyi={A\bibinitperiod},
+           given={Marianne\bibnamedelima Akselsdatter},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bcb5a9a554cfac578d94c1c4f50dcb34}{%
+           family={Gomnæs},
+           familyi={G\bibinitperiod},
+           given={Ulf\bibnamedelima Tore},
+           giveni={U\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Utdanningsforskning.no}%
+      }
+      \strng{namehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{fullhash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{bibnamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authorbibnamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authornamehash}{07a943f825e47f4bd51b904046ebb39f}
+      \strng{authorfullhash}{07a943f825e47f4bd51b904046ebb39f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{18}
+      \field{month}{3}
+      \field{title}{Matematikkfagets utfordringer: Er dybdelæring svaret for alle?}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://utdanningsforskning.no/artikler/2026/matematikkfagets-utfordringer-er-dybdelaring-svaret-for-alle/
+      \endverb
+      \verb{url}
+      \verb https://utdanningsforskning.no/artikler/2026/matematikkfagets-utfordringer-er-dybdelaring-svaret-for-alle/
       \endverb
     \endentry
   \enddatalist
