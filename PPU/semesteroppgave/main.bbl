@@ -132,6 +132,69 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{jensen2026pisa}{book}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
+           family={Jensen},
+           familyi={J\bibinitperiod},
+           given={Fredrik},
+           giveni={F\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=c0ef93480d4e9afd329d988c8e5dd774}{%
+           family={Pettersen},
+           familyi={P\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8641ca82fd56b20abaec5d71be76b89e}{%
+           family={Frønes},
+           familyi={F\bibinitperiod},
+           given={Tove\bibnamedelima Stjern},
+           giveni={T\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ce0e694328f607420839a91f7f45d1a}{%
+           family={Weyergang},
+           familyi={W\bibinitperiod},
+           given={Cecilie},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc72013a2705ac2af56710f2cd4876ae}{%
+           family={Løvgren},
+           familyi={L\bibinitperiod},
+           given={Maria},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=382b1b1317062dc9668ffb70da105fe6}{%
+           family={Eriksen},
+           familyi={E\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cappelen Damm Forskning}%
+      }
+      \strng{namehash}{37ccfbf58c57519804dcc3ff38cefef6}
+      \strng{fullhash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{bibnamehash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{authorbibnamehash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{authornamehash}{37ccfbf58c57519804dcc3ff38cefef6}
+      \strng{authorfullhash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9788202933371}
+      \field{title}{{PISA 2025}: Norske elevers kompetanse i naturfag, lesing og matematikk}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.23865/cdf.301
+      \endverb
+    \endentry
     \entry{kunnskapsdepartementet2025matematikkT}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
@@ -245,12 +308,12 @@
            given={Mogens},
            giveni={M\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=1e64134969c98111da8ffafdffaebd31}{%
+        {{un=1,uniquepart=given,hash=1e64134969c98111da8ffafdffaebd31}{%
            family={Jensen},
            familyi={J\bibinitperiod},
            given={Tomas\bibnamedelima Højgaard},
            giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
       }
       \list{publisher}{1}{%
         {Undervisningsministeriet}%
@@ -314,6 +377,86 @@
       \endverb
       \verb{url}
       \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
+    \endentry
+    \entry{ntb2019jentene}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07b9327c9cb77c02f36c7f4204455ed8}{%
+           family={{NTB}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {forskning.no}%
+      }
+      \strng{namehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{fullhash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{bibnamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authorbibnamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authornamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authorfullhash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{27}
+      \field{month}{8}
+      \field{title}{Jentene gjør det fortsatt bedre enn guttene på skolen}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
+      \endverb
+      \verb{url}
+      \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
+      \endverb
+    \endentry
+    \entry{roed2025biological}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cd529eb7d62334ed7e4db9b6ebe65e06}{%
+           family={Røed},
+           familyi={R\bibinitperiod},
+           given={Marianne},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ecc2388a39326c43f2e3d9af91b87f16}{%
+           family={Schøne},
+           familyi={S\bibinitperiod},
+           given={Pål},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c56468d062f99b6b290ca0343625750}{%
+           family={Strøm},
+           familyi={S\bibinitperiod},
+           given={Marte},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b071ad3395fdb8d24ebd09a5c13f0a02}
+      \strng{fullhash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{bibnamehash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{authorbibnamehash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{authornamehash}{b071ad3395fdb8d24ebd09a5c13f0a02}
+      \strng{authorfullhash}{448868d41d5938094ec8e65f6fd79789}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economics \& Human Biology}
+      \field{langid}{english}
+      \field{title}{How important is girls’ ‘Biological Head Start’ in explaining gender differences in education and the labour market?}
+      \field{volume}{56}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{pages}{101466}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ehb.2024.101466
       \endverb
     \endentry
     \entry{skaalvik2021skolen}{book}{}
@@ -579,6 +722,69 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{jensen2026pisa}{book}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
+           family={Jensen},
+           familyi={J\bibinitperiod},
+           given={Fredrik},
+           giveni={F\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=c0ef93480d4e9afd329d988c8e5dd774}{%
+           family={Pettersen},
+           familyi={P\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8641ca82fd56b20abaec5d71be76b89e}{%
+           family={Frønes},
+           familyi={F\bibinitperiod},
+           given={Tove\bibnamedelima Stjern},
+           giveni={T\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ce0e694328f607420839a91f7f45d1a}{%
+           family={Weyergang},
+           familyi={W\bibinitperiod},
+           given={Cecilie},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc72013a2705ac2af56710f2cd4876ae}{%
+           family={Løvgren},
+           familyi={L\bibinitperiod},
+           given={Maria},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=382b1b1317062dc9668ffb70da105fe6}{%
+           family={Eriksen},
+           familyi={E\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cappelen Damm Forskning}%
+      }
+      \strng{namehash}{37ccfbf58c57519804dcc3ff38cefef6}
+      \strng{fullhash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{bibnamehash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{authorbibnamehash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \strng{authornamehash}{37ccfbf58c57519804dcc3ff38cefef6}
+      \strng{authorfullhash}{53cf9c733fa7004d85e7d2a8dea35286}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9788202933371}
+      \field{title}{{PISA 2025}: Norske elevers kompetanse i naturfag, lesing og matematikk}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.23865/cdf.301
+      \endverb
+    \endentry
     \entry{kunnskapsdepartementet2025matematikkT}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=149ff3352b2b93f4d6b668bbfdfc16f4}{%
@@ -692,12 +898,12 @@
            given={Mogens},
            giveni={M\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=1e64134969c98111da8ffafdffaebd31}{%
+        {{un=1,uniquepart=given,hash=1e64134969c98111da8ffafdffaebd31}{%
            family={Jensen},
            familyi={J\bibinitperiod},
            given={Tomas\bibnamedelima Højgaard},
            giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
       }
       \list{publisher}{1}{%
         {Undervisningsministeriet}%
@@ -761,6 +967,86 @@
       \endverb
       \verb{url}
       \verb https://www.matematikksenteret.no/publikasjoner/sentrale-kjennetegn-p%C3%A5-god-l%C3%A6ring-og-undervisning-i-matematikk
+      \endverb
+    \endentry
+    \entry{ntb2019jentene}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07b9327c9cb77c02f36c7f4204455ed8}{%
+           family={{NTB}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {forskning.no}%
+      }
+      \strng{namehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{fullhash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{bibnamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authorbibnamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authornamehash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \strng{authorfullhash}{07b9327c9cb77c02f36c7f4204455ed8}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{27}
+      \field{month}{8}
+      \field{title}{Jentene gjør det fortsatt bedre enn guttene på skolen}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
+      \endverb
+      \verb{url}
+      \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
+      \endverb
+    \endentry
+    \entry{roed2025biological}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cd529eb7d62334ed7e4db9b6ebe65e06}{%
+           family={Røed},
+           familyi={R\bibinitperiod},
+           given={Marianne},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ecc2388a39326c43f2e3d9af91b87f16}{%
+           family={Schøne},
+           familyi={S\bibinitperiod},
+           given={Pål},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c56468d062f99b6b290ca0343625750}{%
+           family={Strøm},
+           familyi={S\bibinitperiod},
+           given={Marte},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b071ad3395fdb8d24ebd09a5c13f0a02}
+      \strng{fullhash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{bibnamehash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{authorbibnamehash}{448868d41d5938094ec8e65f6fd79789}
+      \strng{authornamehash}{b071ad3395fdb8d24ebd09a5c13f0a02}
+      \strng{authorfullhash}{448868d41d5938094ec8e65f6fd79789}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economics \& Human Biology}
+      \field{langid}{english}
+      \field{title}{How important is girls’ ‘Biological Head Start’ in explaining gender differences in education and the labour market?}
+      \field{volume}{56}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{pages}{101466}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ehb.2024.101466
       \endverb
     \endentry
     \entry{skaalvik2021skolen}{book}{}

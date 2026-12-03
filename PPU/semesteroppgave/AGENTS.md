@@ -39,3 +39,48 @@
 - Rediger eksisterende LaTeX-filer. Undervisningsplanen skal være redigerbar
   LaTeX-kode i `vedlegg-undervisningsplan.tex`, ikke innlimte PDF-sider.
 - Behold det avtalte oppsettet med hele undervisningsplanen samlet på én A4-side.
+
+## Når brukeren ber om «fiks grammatikk»
+
+- Forespørselen gjelder semesteroppgavens `main.tex`, med mindre brukeren
+  uttrykkelig peker på en annen fil. Gjør rettingene i filen.
+- Finn omtrent den setningen brukeren arbeider med, ut fra teksten i meldingen,
+  et eventuelt linjenummer og samtalekonteksten. Les også setningene rundt.
+- Avklar ut fra forespørselen og sammenhengen om rettingen gjelder bare den
+  aktuelle setningen eller også setningene rundt. Spør brukeren hvis omfanget
+  er uklart, og unngå å utvide rettingen til andre deler av dokumentet.
+- Rett grammatikk, skrivefeil og alle ufullstendige setninger innenfor det
+  avtalte omfanget, men behold innholdet og meningen. Ikke legg til nye påstander
+  eller endre faglige vurderinger. Dersom en ufullstendig setning ikke kan
+  fullføres uten å gjette på meningen, foreslå en formulering og spør først.
+- Kom gjerne med forslag til større omskrivinger eller innholdsendringer, men
+  vis forslaget og spør brukeren før slike endringer settes inn. Rene
+  grammatikkrettinger innenfor tydelig angitt omfang kan gjøres direkte.
+- En innlimt artikkellenke kan behandles som en kilde som skal inn i
+  litteraturlisten. Kontroller forfatter, tittel, utgivelsesår og øvrige
+  relevante kildeopplysninger, legg oppføringen i `references.bib`, og erstatt
+  lenken i teksten med en passende henvisning i dokumentets eksisterende
+  BibLaTeX-/APA-oppsett. Gjenbruk en eksisterende oppføring hvis kilden allerede
+  finnes. Ikke gjett på manglende kildeopplysninger. Hvis kilden ikke støtter
+  formuleringen, forklar dette og foreslå en endring før innholdet endres.
+- Du kan kontrollere at dokumentet kompilerer etter rettingene. Følg
+  Workbox-instruksjonene ovenfor, og kontroller de endrede tekstene og
+  kildehenvisningene i PDF-en. Oppgi om kompileringen er kontrollert, og nevn
+  eventuelle gjenværende feil eller relevante advarsler.
+
+- Behold brukerens stemme, skrivestil og egne refleksjoner. Språket kan gjerne
+  fremstå profesjonelt, men rettingene skal ikke endre informasjonen,
+  presisjonen eller styrken i påstandene. Ikke endre for eksempel «kan tyde på»
+  til «viser», eller «forskjell» til «statistisk signifikant forskjell».
+- Rydd også i henvisninger til figurer og ligninger i teksten som bearbeides.
+  Kontroller at henvisningen peker på riktig figur eller ligning, og bruk
+  eksisterende LaTeX-etiketter fremfor manuelt skrevne numre. Bruk konsekvent
+  formatering, for eksempel `figur~\ref{fig:etikett}` og
+  `ligning~\eqref{eq:etikett}` når dette passer dokumentets oppsett. Kontroller
+  etikettens plassering og unngå doble etiketter eller doble parenteser.
+  Hvis målet for henvisningen er uklart, spør før du velger. Ikke endre selve
+  figuren eller det matematiske innholdet som del av en språkretting.
+- Gi en kort tilbakemelding om hva som ble endret, inkludert eventuelle
+  rettinger i kilde-, figur- og ligningshenvisninger. Trekk frem uklarheter
+  eller forslag som trenger brukerens vurdering, og oppgi om kompilering og
+  PDF er kontrollert.
