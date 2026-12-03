@@ -84,3 +84,18 @@
   rettinger i kilde-, figur- og ligningshenvisninger. Trekk frem uklarheter
   eller forslag som trenger brukerens vurdering, og oppgi om kompilering og
   PDF er kontrollert.
+
+## Direkte redigering i Workbox-prosjektet
+
+- Når brukeren ber om en endring eller godkjenner et konkret forslag, gjør
+  endringen direkte i `main.tex` uten å be om ny bekreftelse. Oppdater også
+  `references.bib` når endringen krever en kildeoppføring.
+- Bruk prosjektet som er åpent i brukerens Workbox:
+  `/home/isak/work/research2/PPU/semesteroppgave` (normalt `/root/code` i
+  containeren). Kontroller monteringen ved bruk av Docker. En separat Codex-
+  worktree synkroniseres ikke automatisk med dette prosjektet; ikke la de
+  bestilte endringene bli liggende bare der.
+- Les gjeldende filer før redigering, og bevar brukerens nyere og øvrige
+  endringer. Rene forespørsler om tilbakemelding er ikke i seg selv en bestilling
+  på omskriving. Følg fortsatt verktøyets godkjenningsmekanisme dersom skriving
+  utenfor arbeidsområdet krever utvidet tilgang.
