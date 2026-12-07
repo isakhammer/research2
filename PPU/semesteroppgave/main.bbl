@@ -132,6 +132,43 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{fossum2023vertikale}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c463a2d29d14787897d03d77e3bfd91c}{%
+           family={Fossum},
+           familyi={F\bibinitperiod},
+           given={Janne-Christine},
+           giveni={J\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Fagsnakk}%
+      }
+      \strng{namehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{fullhash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{bibnamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authorbibnamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authornamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authorfullhash}{c463a2d29d14787897d03d77e3bfd91c}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{15}
+      \field{month}{11}
+      \field{title}{Tips til å komme i gang med vertikale tavler}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
+      \endverb
+      \verb{url}
+      \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
+      \endverb
+    \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
         {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
@@ -413,6 +450,40 @@
       \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
       \endverb
     \endentry
+    \entry{opplaeringslova2023}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c6b5d95c69ce4cc6e02b331894c7cc9}{%
+           family={{Opplæringslova}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Lovdata}%
+      }
+      \strng{namehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{fullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{bibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authorbibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authornamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authorfullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{9}
+      \field{month}{6}
+      \field{title}{Lov om grunnskoleopplæringa og den vidaregåande opplæringa (LOV-2023-06-09-30)}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
+      \endverb
+      \verb{url}
+      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
+      \endverb
+    \endentry
     \entry{roed2025biological}{article}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=cd529eb7d62334ed7e4db9b6ebe65e06}{%
@@ -562,6 +633,43 @@
       \endverb
       \verb{url}
       \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+    \endentry
+    \entry{vederhus2025differensiering}{thesis}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ce5ff8b9d9f54ba2a9ab9aa0442e837}{%
+           family={Vederhus},
+           familyi={V\bibinitperiod},
+           given={Margrete},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universitetet i Oslo}%
+      }
+      \strng{namehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{fullhash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{bibnamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authorbibnamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authornamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authorfullhash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{subtitle}{En kvalitativ undersøkelse av differensiering i et tenkende klasserom på videregående skole}
+      \field{title}{Differensiering av utforskende undervisning}
+      \field{type}{mathesis}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.uv.uio.no/ils/forskning/prosjekter/problemlosning-utforsking-vertikale-tavler/publikasjoner/masteroppgave_vederhus.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.uv.uio.no/ils/forskning/prosjekter/problemlosning-utforsking-vertikale-tavler/publikasjoner/masteroppgave_vederhus.pdf
       \endverb
     \endentry
     \entry{aaslund2026matematikkfagets}{online}{}
@@ -722,6 +830,43 @@
       \verb 10.23865/noasp.191.ch1
       \endverb
     \endentry
+    \entry{fossum2023vertikale}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c463a2d29d14787897d03d77e3bfd91c}{%
+           family={Fossum},
+           familyi={F\bibinitperiod},
+           given={Janne-Christine},
+           giveni={J\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {Fagsnakk}%
+      }
+      \strng{namehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{fullhash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{bibnamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authorbibnamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authornamehash}{c463a2d29d14787897d03d77e3bfd91c}
+      \strng{authorfullhash}{c463a2d29d14787897d03d77e3bfd91c}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{15}
+      \field{month}{11}
+      \field{title}{Tips til å komme i gang med vertikale tavler}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
+      \endverb
+      \verb{url}
+      \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
+      \endverb
+    \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
         {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
@@ -1003,6 +1148,40 @@
       \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
       \endverb
     \endentry
+    \entry{opplaeringslova2023}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c6b5d95c69ce4cc6e02b331894c7cc9}{%
+           family={{Opplæringslova}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Lovdata}%
+      }
+      \strng{namehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{fullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{bibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authorbibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authornamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \strng{authorfullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{9}
+      \field{month}{6}
+      \field{title}{Lov om grunnskoleopplæringa og den vidaregåande opplæringa (LOV-2023-06-09-30)}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
+      \endverb
+      \verb{url}
+      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
+      \endverb
+    \endentry
     \entry{roed2025biological}{article}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=cd529eb7d62334ed7e4db9b6ebe65e06}{%
@@ -1152,6 +1331,43 @@
       \endverb
       \verb{url}
       \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \endverb
+    \endentry
+    \entry{vederhus2025differensiering}{thesis}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ce5ff8b9d9f54ba2a9ab9aa0442e837}{%
+           family={Vederhus},
+           familyi={V\bibinitperiod},
+           given={Margrete},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universitetet i Oslo}%
+      }
+      \strng{namehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{fullhash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{bibnamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authorbibnamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authornamehash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \strng{authorfullhash}{8ce5ff8b9d9f54ba2a9ab9aa0442e837}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{subtitle}{En kvalitativ undersøkelse av differensiering i et tenkende klasserom på videregående skole}
+      \field{title}{Differensiering av utforskende undervisning}
+      \field{type}{mathesis}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.uv.uio.no/ils/forskning/prosjekter/problemlosning-utforsking-vertikale-tavler/publikasjoner/masteroppgave_vederhus.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.uv.uio.no/ils/forskning/prosjekter/problemlosning-utforsking-vertikale-tavler/publikasjoner/masteroppgave_vederhus.pdf
       \endverb
     \endentry
     \entry{aaslund2026matematikkfagets}{online}{}

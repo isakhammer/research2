@@ -1,0 +1,100 @@
+% Redigerbare teorifigurer.
+\clearpage
+\refstepcounter{section}
+\label{app:teoretiske-modeller}
+\section*{Vedlegg \thesection: Teoretiske modeller}
+\addcontentsline{toc}{section}{Vedlegg \thesection: Teoretiske modeller}
+
+\begin{figure}[!ht]
+  \centering
+  \begin{tikzpicture}[scale=1.4,
+    kompetanse/.style={font=\footnotesize\bfseries, align=center,
+      fill=white, inner sep=2pt, rounded corners=1pt},
+    gruppe/.style={font=\small, align=center, text width=4.5cm}
+  ]
+    % Overlappende kronblader viser at kompetansene henger sammen.
+    \foreach \vinkel in {22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5} {
+      \begin{scope}[rotate=\vinkel]
+        \path[fill=black!4] (1.75,0) ellipse [x radius=2.15cm, y radius=1.4cm];
+      \end{scope}
+    }
+    \foreach \vinkel in {22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5} {
+      \begin{scope}[rotate=\vinkel]
+        \draw[black!65, line width=0.55pt]
+          (1.75,0) ellipse [x radius=2.15cm, y radius=1.4cm];
+      \end{scope}
+    }
+
+    \node[kompetanse] at (112.5:2.7) {Tankegangs-\\kompetanse};
+    \node[kompetanse] at (157.5:2.7) {Problem-\\behandlings-\\kompetanse};
+    \node[kompetanse] at (202.5:2.7) {Modellerings-\\kompetanse};
+    \node[kompetanse] at (247.5:2.7) {Resonnements-\\kompetanse};
+    \node[kompetanse] at (67.5:2.7) {Representasjons-\\kompetanse};
+    \node[kompetanse] at (22.5:2.7) {Symbol- og\\formalisme-\\kompetanse};
+    \node[kompetanse] at (337.5:2.7) {Kommunikasjons-\\kompetanse};
+    \node[kompetanse] at (292.5:2.7) {Hjelpemiddel-\\kompetanse};
+
+    \node[gruppe] at (-2.3,4.7)
+      {Å \textbf{spørre og svare}\\i, med og om matematikk};
+    \node[gruppe] at (2.3,4.7)
+      {Å håndtere \textbf{språk og redskaper}\\i matematikk};
+    \draw[line width=0.65pt]
+      (-3.9,5.45) .. controls (-1.3,5.45) and (0,4.8) .. (0,3.75)
+      .. controls (0,4.8) and (1.3,5.45) .. (3.9,5.45);
+    \draw[line width=0.65pt]
+      (-3.9,-4.4) .. controls (-1.3,-4.4) and (0,-3.95) .. (0,-3.5)
+      .. controls (0,-3.95) and (1.3,-4.4) .. (3.9,-4.4);
+  \end{tikzpicture}
+  \caption{Elevenes åtte matematiske kompetansene definert av \textcite{NissJensen2002}. Her blir det skilt mellom kompetansen å 1) spørre og svare, spesifikt rettet mot resonnere og problemløsning, og 2) det å håndtere språk og redskaper i matematikk, i dette tilfellet notasjon, representasjon og bruk av hjelpermidler. Dette er tegnet som en blomst da mange av disse kompetansene overlapper.}
+  \label{fig:matematiske-kompetanser}
+\end{figure}
+
+
+\clearpage
+
+% Norsk bearbeiding av figur 5 i Ball, Thames og Phelps (2008, s. 403).
+% Figurer og tekst er redigerbar LaTeX/TikZ-kode.
+\begin{figure}[!ht]
+  \centering
+  \begin{tikzpicture}[
+    knowledgearea/.style={font=\small\sffamily, align=left, inner sep=0pt},
+    heading/.style={font=\scriptsize\sffamily\bfseries, align=center}
+  ]
+    \node[heading] at (-3.25,4.35) {FAGKUNNSKAP};
+    \node[heading] at (3.25,4.35) {FAGDIDAKTISK KUNNSKAP};
+
+    \draw[line width=0.65pt] (0,0) ellipse [x radius=6.5cm, y radius=3.9cm];
+    % Clip the partitions to the ellipse, as in the original figure.
+    \begin{scope}
+      \clip (0,0) ellipse [x radius=6.5cm, y radius=3.9cm];
+      \draw[line width=0.5pt] (-3.1,-4) -- (-3.1,4);
+      \draw[line width=0.5pt] (0,-4) -- (0,4);
+      \draw[line width=0.5pt] (3.4,-4) -- (3.4,4);
+      \draw[line width=0.5pt] (-6.5,0.1) -- (-3.1,0.1);
+      \draw[line width=0.5pt] (0,0.1) -- (3.4,0.1);
+    \end{scope}
+
+    \node[knowledgearea, text width=2.2cm] at (-4.2,1.2)
+      {Allmenn\\fagkunnskap\\(CCK)};
+    \node[knowledgearea, text width=1.9cm] at (-4.5,-1.05)
+      {Horisont-\\kunnskap};
+    \node[knowledgearea, text width=2.65cm] at (-1.55,0.2)
+      {Spesialisert\\fagkunnskap\\(SCK)};
+    \node[knowledgearea, text width=2.8cm] at (1.7,1.35)
+      {Kunnskap om\\fag og elever\\(KCS)};
+    \node[knowledgearea, text width=2.8cm] at (1.7,-1.5)
+      {Kunnskap om\\fag og\\undervisning (KCT)};
+    \node[knowledgearea, text width=1.9cm] at (5.0,0.1)
+      {Kunnskap\\om fag og\\læreplan};
+  \end{tikzpicture}
+  \caption[Undervisningskunnskap i matematikk]{Undervisningskunnskap i matematikk.
+    Norsk bearbeiding av figur~5 hos \textcite[s.~403]{BallThamesPhelps2008}.
+    \textbf{Allmenn fagkunnskap (CCK)} er matematikkunnskap som også brukes utenfor undervisning.
+    \textbf{Spesialisert fagkunnskap (SCK)} trengs særlig i lærerarbeidet, for eksempel for å vurdere elevers løsningsmetoder.
+    \textbf{Horisontkunnskap} gjelder sammenhenger mellom dagens og senere matematikk.
+    \textbf{Kunnskap om fag og elever (KCS)} gjelder elevers tenkemåter og misoppfatninger.
+    \textbf{Kunnskap om fag og undervisning (KCT)} gjelder valg av eksempler, forklaringer og representasjoner.
+    \textbf{Kunnskap om fag og læreplan} gjelder læreplaner og undervisningsmateriell.}
+  \label{fig:mathematical-knowledge-for-teaching}
+\end{figure}
+\clearpage

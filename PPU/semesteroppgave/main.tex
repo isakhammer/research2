@@ -13,7 +13,8 @@
 \usepackage{graphicx}
 \usepackage{tikz}
 \IfFileExists{phvr8t.tfm}{\usepackage[scaled=0.95]{helvet}}{}
-\usepackage{amsmath}
+\usepackage{mathtools}
+\newtagform{oppgave}[\textbf]{}{)}
 
 % Referanser
 \usepackage[
@@ -103,6 +104,11 @@ Kilde: \href{https://www.uv.uio.no/ils/studier/eksamen/semesteroppgaven-bokmal.h
 Vi skal gjennom denne oppgaven følge en økt der vi utforsker hvordan elevene tilegner seg ny kunnskap, gjerne med et noenlunde mer teoretisk nivå enn de her vant til fra ungdomskolen. I utgangspunkt er vi ute etter å analysere hvordan elevene
 klarer å akkumulere ny abstrakt kunnskap, og hvordan dette utvikler seg utover timen. Her ønsker vi å drøfte hvordan vi kan ta vare på både de sterke og de svake elevene, ved å legge trykk på rasjonell forståelse over instrumentell forståelse  av forskjellige typer matematisk kompetanser \parencite{NissJensen2002}.
 
+På bakgrunn av dette undersøker jeg følgende problemstilling:
+
+\emph{Hvilke utfordringer kommer til uttrykk når elevene arbeider med faktorisering gjennom ulike arbeidsmåter, og hvordan kan læreren møte disse utfordringene?}
+
+
 
 
 
@@ -171,29 +177,35 @@ I ukene før dobbeltimen hadde klassen også arbeidet med å forkorte enkle alge
 I første omgang gikk læreren metodevis til verks med tradisjonell tavleundervisning, men med sterk dialogføring med elevene for oppgave \eqref{eq:1a} og \eqref{eq:1b}. For \eqref{eq:1c}, så skulle elevene alene sitte stille med med  postit-lapp prøve å regne seg frem til
 svaret. Den gule lappen hadde to funksjoner; først at de ble tvungen til å tenke selv, og at læreren kunne samle inn lappene etterpå for å se hvem som har regnet riktig og ikke.
 
+\begingroup
+\usetagform{oppgave}
 \begin{align}
-    &\frac{4x}{x} \tag{1a}\label{eq:1a} \\
-    &\frac{x(x+1)}{(x+1)} \tag{1b}\label{eq:1b} \\
-    &\frac{x^2 + x}{x+1} \tag{1c}\label{eq:1c}
+    & \frac{4x}{x} \tag{1a}\label{eq:1a} \\
+    & \frac{x(x+1)}{(x+1)} \tag{1b}\label{eq:1b} \\
+    & \frac{x^2 + x}{x+1} \tag{1c}\label{eq:1c}
 \end{align}
+\endgroup
 
 Elevene ble da satt til å forenkle oppgaven, 
-\begin{equation*}
-    \text{1d) }\frac{x^2 + 2x + 1}{x+1}
-\end{equation*}
-på såkalt vertikal tavle, to og to i 20 minutter frem til pausen.  
+\begingroup
+\usetagform{oppgave}
+\begin{align}
+    & \frac{x^2 + 2x + 1}{x+1} \tag{1d}\label{eq:1d}
+\end{align}
+\endgroup
+på såkalt vertikal tavle \parencite{fossum2023vertikale} med to og to i 20 minutter frem til pausen.  
 
 I andre time gikk vi frem på samme måte for å introdusere produktregelen, med følgende progresjon,  
+\begingroup
+\usetagform{oppgave}
 \begin{align}
-    \text{2a)}\quad & 4x = 0,
-    \qquad \text{2b)}\quad 4(x-1) = 0, \notag \\
-    &(x-1)(x-1)= 0 \tag{2c}\label{eq:2c}
+    & 4x = 0, \tag{2a}\label{eq:2a} \\
+    & 4(x-1) = 0, \tag{2b}\label{eq:2b} \\
+    & (x-1)(x-1)= 0 \tag{2c}\label{eq:2c}
 \end{align}
+\endgroup
 
 Dette ble gjennomført med klassisk tavle undervisning. Før de siste 20 min av undervisningsopplegget, skulle løse tilsvarende oppgaver i boken. 
-
-
-I første time var de aktiv og løste oppgavene alene 
 
 
 
@@ -213,7 +225,8 @@ Da vi presenterte oppgave~\eqref{eq:1c}, skulle hver elev regne hver for seg på
 Dette er en indikasjon på at de i dette tilfellet har en instrumentell forståelse av brøk fremfor en relasjonell forståelse, der de har dypere innsikt i problemet.
 Instrumentell forståelse handler om å kunne bruke regler og formler for å løse matematiske oppgaver. Eleven vet hvilken fremgangsmåte som gir svaret, men forstår ikke nødvendigvis hvorfor den fungerer. Relasjonell forståelse innebærer også å forstå sammenhengene mellom matematiske begreper og kunne begrunne fremgangsmåten som brukes \parencite{nosrati2015sentrale}. Problemet med instrumentell forståelse er at det blir vanskelig å generalisere når antallet regler blir stort og anvendelsesområdene spesifikke.
 
-Dessverre er det ikke ukjent at det i ungdomsskolen legges stor vekt på å vise hvordan man finner det riktige svaret, og oppgavene elevene arbeider med, er ofte like i strukturen (om ikke identiske). Å vite hvorfor og å se sammenhenger får mindre oppmerksomhet \parencite{nosrati2015sentrale}.
+Dessverre er det ikke ukjent at det i ungdomsskolen legges stor vekt på å lære elevene tommelfingerregler for å finne det riktige svaret. Oppgavene elevene arbeider med, har ofte lik struktur. Å vite hvorfor og å se sammenhenger får mindre oppmerksomhet \parencite{nosrati2015sentrale}.
+
 Et eksempel på dette kan være elevenes bruk av regnerekkefølgen PEMDAS (parenteser, eksponenter, multiplikasjon og divisjon, addisjon og subtraksjon). Regnerekkefølgen angir hvordan regneoperasjoner skal prioriteres, men krever ikke at parenteser multipliseres ut. Ved omskriving av algebraiske uttrykk må man også vurdere hvilken form som er hensiktsmessig for å løse oppgaven.
 Litt uventet var dette en kilde til problemer da vi begynte å manipulere andregradsuttrykk, selv om de fleste elevene var godt kjent med den geometriske utledningen av kvadratsetningene.
 
@@ -231,17 +244,12 @@ Noen elever stilte seg kritiske til hvordan man på forhånd kan vite at man ska
 \subsection*{Tilpasset opplæring}%
 \label{sub:tilpasset_opplaering}
 
-Da vi har to spesifikke elever som skiller seg ut, 
-
-Hver eneste elev tilpasset opplæring. Da vi ser at det generelle undervisningsopplegg
-
-
-
-Opplæringslova §~11-1 fastsetter følgende:
+I klassen har vi to elever som skiller seg ut, der den ene har forståelse langt over det som er forventet og den andre sliter såvidt med å stå. I følge Opplæringsloven §~11-1 har alle elever krav tilpasset opplæring. Den sier følgende:
 \begin{quote}
 Kommunen og fylkeskommunen skal sørgje for at opplæringa er tilpassa, det vil seie at elevane får eit tilfredsstillande utbytte av opplæringa uavhengig av føresetnader, og at alle skal få utnytta og utvikla evnene sine. Lærebedrifta skal sørgje for tilpassa opplæring for dei som har læretid i bedrift.
 \parencite[\S~11-1]{opplaeringslova2023}
 \end{quote}
+Åpenbart betyr dette at vi må ta hensyn til disse to elevenes behov, da jeg ser at den generelle undervisningen passet godt for nivået for resten av klassen.
 
 
 
@@ -265,8 +273,8 @@ Sett i lys av produktregelen og faktorisering er dette såpass abstrakte regler 
 over $f(x)g(x) = 0$ for to funksjoner $g$ og $f$. 
 
 Personlig mener jeg at det er en god middelvei. For å få god mestring innen matematikk er det viktig man blir utfordret faglig. Dette er en stor utfordring for læreren da det vil kreve god horisontalkunnskap og kreativitet for å gi godt tilpasset
-oppgaver (se figur~\ref{fig:mathematical-knowledge-for-teaching}, basert på \textcite{BallThamesPhelps2008}). Jeg mener også det er fult mulig å lage undervisning som kan utfordre den flinke eleven enten i form av å utforske eller å lage egne oppgaver. Imidltertidig mener jeg også at det er feil å la den eleven få videre med
-pensum, som å for eksempel flytte eleven opp klassetrinn i matematikk da man oppnår et heterogent klasserom som åpner opp for videre kompetanseutvikling i form av språk, kommunikasjon og notasjon (se figur~\ref{fig:matematiske-kompetanser}, basert på \textcite{NissJensen2002}).
+oppgaver (se figur~\ref{fig:mathematical-knowledge-for-teaching} i vedlegg~\ref{app:teoretiske-modeller}, basert på \textcite{BallThamesPhelps2008}). Jeg mener også det er fult mulig å lage undervisning som kan utfordre den flinke eleven enten i form av å utforske eller å lage egne oppgaver. Imidltertidig mener jeg også at det er feil å la den eleven få videre med
+pensum, som å for eksempel flytte eleven opp klassetrinn i matematikk da man oppnår et heterogent klasserom som åpner opp for videre kompetanseutvikling i form av språk, kommunikasjon og notasjon (se figur~\ref{fig:matematiske-kompetanser} i vedlegg~\ref{app:teoretiske-modeller}, basert på \textcite{NissJensen2002}).
 
 Som et sidesprang, så opplevde jeg også at andre elever ble sjalu da hun fikk oppgave.
 
@@ -299,58 +307,48 @@ vil si for å gi denne eleven mestring, kan det faktisk heller være en strategi
 \subsection*{Tavleundervisning, Gul lapp og Vertikal tavle}%
 \label{sub:tavleundervisning_gul_lapp_og_vertikal_tavle}
 
+\begin{tcolorbox}
+    Koble til klasseledelse og relasjonsbygging! 
 
-% Tavleundervisning, Gul lapp og Vertikal tavle
+    Variasjoner i undervisning: hovedgrunnen er at man angriper forskjellige matematiske kompetanser. Som skrevet i  , har vi både 
+\end{tcolorbox}
+
+God læring forutsetter god struktur og et godt læringsfellesskap,     
+
+\begin{itemize}
+    \item Strukturperspektivet kjennetegnes av en ledelse basert på tydelige regler. Undervisningen ledes av læreren, lærestoff formidles på en strukturert måte og læreren framstår som leder med klare forventninger til elevene. Læreren legger forholdene til rette gjennom etablerte rutiner og en klar organisering av undervisningen.
+    \item Kulturperspektivet er nærmere forbundet med relasjonelle og dialogiske aspekter. Kulturperspektivet kjennetegnes av en elevorientert ledelse der samspill og kommunikasjon er sentralt. 
+    \item  Læringsperspektivet:  Fagdigdatikk der lærerens valg av lærestoff, undervisningsmetoder og prioritering av aktiviteter vil påvirke læringen både hos enkeltelevene og for hele klassen. Og i dette tilfellet er det viktig da matematikk består
+        av vesentlig forskjellige faglige og sosiale kompetanser, se \cite{NissJensen2002} vist i Figur \ref{fig:matematiske-kompetanser}.
+\end{itemize}
+
+Gjennom undervisningsøkten gikk vi gjennom hovedsaklig tre stk merkbare undervisningsmetoden. I prinsippet er det flere grunner til å ha mange metoder under beltet.
+
+Først er det viktig at vi har variasjon i undervisningen. Dette kan argumenteres i  
+
+
+
 
 \begin{itemize}
     \item \textbf{Tavleundervisning}  
-AUsubels deduktive teori, der vi prøver så sikte 
-Mer fokus på formiddellæring på en systematisk måte. Var egentlig her jeg som lærer vi også så at mange av de slet litt algebra
+Ausubels deduktive teori, der vi prøver så sikte Mer fokus på formiddellæring på en systematisk måte. Var egentlig her jeg som lærer vi også så at mange av de slet litt algebra
 
-\item \textbf{Gul lapp, og egne oppgaver}  
-Utforsking, på egen hånd. 
 
 \item \textbf{Vertikal tavle} : kommunikasjonkompetanse.
-Er lærermetoden som elevene foretrekker. Antageligvis sosialt. 
+Er lærermetoden som elevene foretrekker, da den er sosial. Den metoden der elevene får testet flest kompetanser, for eksempel må elevene både kunne beskrive resonnere sin tankegang, men også kunne kommunisere denne på en fornuftig måte vel hjelp av symbol- og
+formalisme for at medeleven skal kunne forstå det. Elevene bruker også tid å går rundt å ser på andres løsninger, og om notasjonen er der den skal være. En stor ulempe med denne metoden er at mange elever kan "gjemme seg", om de ikke forstår noe
+eller synes det er kjedelig. På den andre siden kan flinke elever løse problemer i et mye høyere tempo enn sin medelev, og da kan føre til and medeleven får mindre gevinst
+\parencite[59, 72]{vederhus2025differensiering}.  
+
+Om man kjører denne undervisningsformen over tid kan faktisk svake elever falle av   
     
+\item \textbf{Gul lapp, og egne oppgaver}  
+Utforsking, på egen hånd. Egentlig blir eleven tungen til å tenke selv. I motsetning til vertikal tavle, så vil det med egne oppgaver tvinge elevene svare på matematikken selv uten hjelp.    
+
 \end{itemize}
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\section*{Konstruktivistiske teorier}%
+\section*{Konstruktivistiske teorier}% 
 
     
      \begin{itemize}
@@ -437,8 +435,6 @@ For å undersøke elevens aktuelle utviklingsnivå og nærmeste utviklingssone k
 
 
 
-
-
 \begin{tcolorbox}
     kanskje referere til hjelpløshet? Referere til horisontalkunnskap, den boblen der med kunnskap. Vi må også finne teori for rasjonell og instrumental forståelse. Gjerne også teori om utviklingssone med og uten hjelp (Vigotsky?)
 
@@ -460,96 +456,6 @@ For å undersøke elevens aktuelle utviklingsnivå og nærmeste utviklingssone k
 
 
 % Norsk bearbeiding av figur 4.1 i Niss og Jensen (2002, s. 45).
-\begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[scale=1.4,
-    kompetanse/.style={font=\footnotesize\bfseries, align=center,
-      fill=white, inner sep=2pt, rounded corners=1pt},
-    gruppe/.style={font=\small, align=center, text width=4.5cm}
-  ]
-    % Overlappende kronblader viser at kompetansene henger sammen.
-    \foreach \vinkel in {22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5} {
-      \begin{scope}[rotate=\vinkel]
-        \path[fill=black!4] (1.75,0) ellipse [x radius=2.15cm, y radius=1.4cm];
-      \end{scope}
-    }
-    \foreach \vinkel in {22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5} {
-      \begin{scope}[rotate=\vinkel]
-        \draw[black!65, line width=0.55pt]
-          (1.75,0) ellipse [x radius=2.15cm, y radius=1.4cm];
-      \end{scope}
-    }
-
-    \node[kompetanse] at (112.5:2.7) {Tankegangs-\\kompetanse};
-    \node[kompetanse] at (157.5:2.7) {Problem-\\behandlings-\\kompetanse};
-    \node[kompetanse] at (202.5:2.7) {Modellerings-\\kompetanse};
-    \node[kompetanse] at (247.5:2.7) {Resonnements-\\kompetanse};
-    \node[kompetanse] at (67.5:2.7) {Representasjons-\\kompetanse};
-    \node[kompetanse] at (22.5:2.7) {Symbol- og\\formalisme-\\kompetanse};
-    \node[kompetanse] at (337.5:2.7) {Kommunikasjons-\\kompetanse};
-    \node[kompetanse] at (292.5:2.7) {Hjelpemiddel-\\kompetanse};
-
-    \node[gruppe] at (-2.3,4.7)
-      {Å \textbf{spørre og svare}\\i, med og om matematikk};
-    \node[gruppe] at (2.3,4.7)
-      {Å håndtere \textbf{språk og redskaper}\\i matematikk};
-    \draw[line width=0.65pt]
-      (-3.9,5.45) .. controls (-1.3,5.45) and (0,4.8) .. (0,3.75)
-      .. controls (0,4.8) and (1.3,5.45) .. (3.9,5.45);
-    \draw[line width=0.65pt]
-      (-3.9,-4.4) .. controls (-1.3,-4.4) and (0,-3.95) .. (0,-3.5)
-      .. controls (0,-3.95) and (1.3,-4.4) .. (3.9,-4.4);
-  \end{tikzpicture}
-  \caption{Elevenes åtte matematiske kompetansene definert av \textcite{NissJensen2002}. Her blir det skilt mellom kompetansen å 1) spørre og svare, spesifikt rettet mot resonnere og problemløsning, og 2) det å håndtere språk og redskaper i matematikk, i dette tilfellet notasjon, representasjon og bruk av hjelpermidler. Dette er tegnet som en blomst da mange av disse kompetansene overlapper.}
-  \label{fig:matematiske-kompetanser}
-\end{figure}
-
-
-% Norsk bearbeiding av figur 5 i Ball, Thames og Phelps (2008, s. 403).
-% Figurer og tekst er redigerbar LaTeX/TikZ-kode.
-\begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[
-    knowledgearea/.style={font=\small\sffamily, align=left, inner sep=0pt},
-    heading/.style={font=\scriptsize\sffamily\bfseries, align=center}
-  ]
-    \node[heading] at (-3.25,4.35) {FAGKUNNSKAP};
-    \node[heading] at (3.25,4.35) {FAGDIDAKTISK KUNNSKAP};
-
-    \draw[line width=0.65pt] (0,0) ellipse [x radius=6.5cm, y radius=3.9cm];
-    % Clip the partitions to the ellipse, as in the original figure.
-    \begin{scope}
-      \clip (0,0) ellipse [x radius=6.5cm, y radius=3.9cm];
-      \draw[line width=0.5pt] (-3.1,-4) -- (-3.1,4);
-      \draw[line width=0.5pt] (0,-4) -- (0,4);
-      \draw[line width=0.5pt] (3.4,-4) -- (3.4,4);
-      \draw[line width=0.5pt] (-6.5,0.1) -- (-3.1,0.1);
-      \draw[line width=0.5pt] (0,0.1) -- (3.4,0.1);
-    \end{scope}
-
-    \node[knowledgearea, text width=2.2cm] at (-4.2,1.2)
-      {Allmenn\\fagkunnskap\\(CCK)};
-    \node[knowledgearea, text width=1.9cm] at (-4.5,-1.05)
-      {Horisont-\\kunnskap};
-    \node[knowledgearea, text width=2.65cm] at (-1.55,0.2)
-      {Spesialisert\\fagkunnskap\\(SCK)};
-    \node[knowledgearea, text width=2.8cm] at (1.7,1.35)
-      {Kunnskap om\\fag og elever\\(KCS)};
-    \node[knowledgearea, text width=2.8cm] at (1.7,-1.5)
-      {Kunnskap om\\fag og\\undervisning (KCT)};
-    \node[knowledgearea, text width=1.9cm] at (5.0,0.1)
-      {Kunnskap\\om fag og\\læreplan};
-  \end{tikzpicture}
-  \caption[Undervisningskunnskap i matematikk]{Undervisningskunnskap i matematikk.
-    Norsk bearbeiding av figur~5 hos \textcite[s.~403]{BallThamesPhelps2008}.
-    \textbf{Allmenn fagkunnskap (CCK)} er matematikkunnskap som også brukes utenfor undervisning.
-    \textbf{Spesialisert fagkunnskap (SCK)} trengs særlig i lærerarbeidet, for eksempel for å vurdere elevers løsningsmetoder.
-    \textbf{Horisontkunnskap} gjelder sammenhenger mellom dagens og senere matematikk.
-    \textbf{Kunnskap om fag og elever (KCS)} gjelder elevers tenkemåter og misoppfatninger.
-    \textbf{Kunnskap om fag og undervisning (KCT)} gjelder valg av eksempler, forklaringer og representasjoner.
-    \textbf{Kunnskap om fag og læreplan} gjelder læreplaner og undervisningsmateriell.}
-  \label{fig:mathematical-knowledge-for-teaching}
-\end{figure}
 
 
 
@@ -560,199 +466,78 @@ For å undersøke elevens aktuelle utviklingsnivå og nærmeste utviklingssone k
 
 
 
-     \subsection*{Hvordan ta hensyn til andre elever}%
-     \label{sub:hvordan_ta_hensyn_til_andre_elever}
+
+%      \subsection*{Hvordan ta hensyn til andre elever}%
+%      \label{sub:hvordan_ta_hensyn_til_andre_elever}
      
      
      
      
 
 
-Hvordan kan jeg ivareta alle elevenes læringsbehov og bygge deres utholdenhet og evne til å stå i arbeidet med en vanskelig oppgave over tid. Dette er da en forskjell til T-matematikken  
-Kan man  ta hensyn til svake og sterke elever?
-             Vi hadde en sterk elev, som faktisk var meget mottagelig for vanskelige oppgaver. Der jeg allerede tidlig tidlig i undervisningen samlet et dokument med eksamensoppgaver innen Vi hadde også en svak elev, som generelt hadde alminnelige regnevanskerm men som hadde ambisiøse planer om å bli veterinær.
-Her bant annet vil vi diskutere klasseledelse.
+% Hvordan kan jeg ivareta alle elevenes læringsbehov og bygge deres utholdenhet og evne til å stå i arbeidet med en vanskelig oppgave over tid. Dette er da en forskjell til T-matematikken  
+% Kan man  ta hensyn til svake og sterke elever?
+%              Vi hadde en sterk elev, som faktisk var meget mottagelig for vanskelige oppgaver. Der jeg allerede tidlig tidlig i undervisningen samlet et dokument med eksamensoppgaver innen Vi hadde også en svak elev, som generelt hadde alminnelige regnevanskerm men som hadde ambisiøse planer om å bli veterinær.
+% Her bant annet vil vi diskutere klasseledelse.
 
 
 
 
-Vi skal også diskutere hvordan vi kan ta være på sterke elever, ved bruk av spesialkunnskap.
-Men også hvordan vi bruker horisontal kunnskap til å se hvorfor dette er nyttig og deres kunnskap
+% Vi skal også diskutere hvordan vi kan ta være på sterke elever, ved bruk av spesialkunnskap.
+% Men også hvordan vi bruker horisontal kunnskap til å se hvorfor dette er nyttig og deres kunnskap
 
 
-Vi skal i dette prosjektet også snakke om hvordan vi går frem i form av rasjonell versus instrumentell forståelse. 
+% Vi skal i dette prosjektet også snakke om hvordan vi går frem i form av rasjonell versus instrumentell forståelse. 
 
-- Koble til Vygotsky med aktuell sone og nærmeste utviklingsone ( hjelp alene versus med læring.)
-- Se samling med piatre
-- Den der artikkelen med de svake
-
-
-
-Ekstra problemstilling:
-Kan matematisk modenhet utvikles hos de svake elevene når de introduseres for mer abstrakte og krevende ooppgaver
-tidligere i undervisningen, eller
-bør de de først få oppleve mestring gjennom enkle oppgaver gradvis og bygge opp et grunnlag med mengdetrening.
+% - Koble til Vygotsky med aktuell sone og nærmeste utviklingsone ( hjelp alene versus med læring.)
+% - Se samling med piatre
+% - Den der artikkelen med de svake
 
 
-\begin{tcolorbox}
+
+% Ekstra problemstilling:
+% Kan matematisk modenhet utvikles hos de svake elevene når de introduseres for mer abstrakte og krevende ooppgaver
+% tidligere i undervisningen, eller
+% bør de de først få oppleve mestring gjennom enkle oppgaver gradvis og bygge opp et grunnlag med mengdetrening.
+
+
+% \begin{tcolorbox}
     
-\label{sec:problemstilling_til_semesteroppgave}
+% \label{sec:problemstilling_til_semesteroppgave}
 
 
-Problemstilling til semesteroppgave:
-\begin{itemize}
-    \item
-Hvordan kan jeg ivareta alle elevenes læringsbehov og bygge deres utholdenhet og evne til å stå i arbeidet med en
-vanskelig oppgave over tid.
+% Problemstilling til semesteroppgave:
+% \begin{itemize}
+%     \item
+% Hvordan kan jeg ivareta alle elevenes læringsbehov og bygge deres utholdenhet og evne til å stå i arbeidet med en
+% vanskelig oppgave over tid.
 
-\item Kan man ta hensyn til svake og sterke elever?
-    \begin{itemize}
-        \item Koble til klasseledelse
-        \item Den sirkelen med læringsbehov ved å bruke horisontal kunnskap, spesialkunnskap, elevens kunnskap etc etc
-        \item  Læringskurve: - rasjonell versus instrumentell forståelse.
+% \item Kan man ta hensyn til svake og sterke elever?
+%     \begin{itemize}
+%         \item Koble til klasseledelse
+%         \item Den sirkelen med læringsbehov ved å bruke horisontal kunnskap, spesialkunnskap, elevens kunnskap etc etc
+%         \item  Læringskurve: - rasjonell versus instrumentell forståelse.
 
-            - Koble til Vygotsky med aktuell sone og nærmeste utviklingsone ( hjelp alene versus med læring.)
-    \end{itemize}
-\end{itemize}
-
-
-
-
-
-- Se samling med piastre
-- Den der artikkelen med de svake
+%             - Koble til Vygotsky med aktuell sone og nærmeste utviklingsone ( hjelp alene versus med læring.)
+%     \end{itemize}
+% \end{itemize}
 
 
 
-Ekstra problemstilling:
-Kan matematisk modenhet utvikles hos de svake elevene når de introduseres for mer abstrakte og krevende ooppgaver
-tidligere i undervisningen, eller
-bør de de først få oppleve mestring gjennom enkle oppgaver gradvis og bygge opp et grunnlag med mengdetrening.
+
+
+% - Se samling med piastre
+% - Den der artikkelen med de svake
+
+
+
+% Ekstra problemstilling:
+% Kan matematisk modenhet utvikles hos de svake elevene når de introduseres for mer abstrakte og krevende ooppgaver
+% tidligere i undervisningen, eller
+% bør de de først få oppleve mestring gjennom enkle oppgaver gradvis og bygge opp et grunnlag med mengdetrening.
     
-\end{tcolorbox}
+% \end{tcolorbox}
 
-
-
-\subsection*{Kort beskrivelse av timen}%
-\label{sub:kort_beskrivelse}
-
-% Bruke og forstå kvadratsetningene $(a+ b)^2 = a^2 + 2ab + b^2$. Bli
-%   introdusert for egenskapene til andregradsuttrykk i ligninger. Elevene skal også bli kjent med
-%   begrepet faktorisering av uttrykk og hvordan dette henger
-% sammen med produktregelen, der $ a\cdot b = 0 \implies a = 0 \textit{ eller } b=0 $. Eleven skal
-% også kunne faktorisere enkle andregradsuttrykk.
-
-% Elevene har brukt mange undervisningstimer på å utlede den første og
-%   den andre kvadratsetningen. De har nå god trening i å gå fra faktorisert form til et utvidet
-%   uttrykk. I denne dobbeltimen skal vi prøve å lære elevene hvordan de kan gå fra et utvidet uttrykk
-%   til faktorisert form. For å motivere elevene bruker vi produktregelen og ligninger som
-%   utgangspunkt, slik at elevene må faktorisere uttrykket for å finne svaret. En av fallgruvene er at
-%   produktregelen, som algebraisk sett er et enkelt resultat, kan virke svært abstrakt når vi
-%   kombinerer den med faktorisering av andregradsuttrykk.
-
-% For å lage en myk start, så prøvde vi veldig lett å introdusere konseptuelt hva det vil si å dele et tall eller en ukjent på seg selv.
-% I dette tilfellet var progresjonen å forenkle
-% \[
-% \begin{aligned}
-%     \text{1a)}\quad &\frac{4x}{x}  ,
-%     \qquad \text{1b)}\quad \frac{x(x+1)}{(x+1)} , \\
-% \end{aligned}
-% \]
-
-% Deretter ga læreren en gul lapp, der de selv skulle ved hjelp av de de har lært regne ut  
-% \begin{equation}
-%     \text{1c)}\quad &\frac{x^2 + x}{x+1}  \\
-% \end{equation}
-
-% Elevene ble da satt til å løse oppgaven på såkalt vertikal tavle, to og to:
-% \begin{equation}
-%     \text{1d) } \quad  \frac{x^2 + 2x + 1}{x+1}
-% \end{equation}
-
-%  I andre time gikk vi frem på samme måte for å introdusere produktregelen, med følgende progresjon:
-
-% \[
-% \begin{aligned}
-%     \text{2a)}\quad & 4x = 0,
-%     \qquad \text{2b)}\quad 4(x-1) = 0, \\
-%     \text{2c)}\quad &(x-1)(x-1)= 0
-% \end{aligned}
-% \]
-
-% Etterpå skulle elevene jobbe alene med tilsvarende oppgaver i boka.
-    
-
-\subsection*{Hva gjorde læreren?}%
-\label{sub:hva_gjore_laereren}
-
-
-
-\subsection*{Hva gjorde elevene?}%
-\label{sub:hva_gjorde_elevene}
-
-
-
-\subsection*{Hvilken forventet motivasjon og kunnskap hadde elevene}%
-\label{sub:elevenes_forutsetninger}
-
-I denne klassen har elevene variert bakgrunn. De kommer fra ulike
-  ungdomskoler og sosiale livssituasjoner og har erfaring med ulike lærere og ulik
-  undervisningspraksis. Vi kan likevel forvente at de er kjent med ligninger og
-regneoperasjoner, men det vil antakelig være behov for oppfriskning og oppklaring av misforståelser.
-Det kan også være variasjon i disiplin og utholdenhet, da mange kan ha vansker med å holde
-oppmerksomheten over tid når ting blir vanskelige. Det vil si at det kan
-være svakere elever i rommet som både har lav utholdenhet og sliter med grunnleggende regneferdigheter.
-
- 
-
-
-
-\section{Analyse og drøfting av undervisningsopplegget}
-\label{sec:analyse}
-
-\subsection{Erfaringer fra praksis}
-
-%Observert flere ganger i videoen, ser vi elevene være ukonsentrerte. For eksempel ble det tydelig observert at den ene gruppa begynte å kaste kritt på hverandre, noen sover i timen, og på et tidspunkt ble det spilt musikk på toppen av et skap midt i undervisningen. Ut fra videoen kan det også oppleves at mange elever synes matematikk er et vanskelig fag.
-
-%%Som et tiltak for å forbedre klassemiljøet har hun laget en kontrakt som sier at elevene skal følge med i timen og utnytte tiden i skolen for læring, men som åpenbart ikke blir fulgt av elevene. Det skal dog sies at noen elever syntes dette er
-%forstyrrende, blant annet da det ble spilt musikk i undervisningen. En annen elev ble faktisk så frustrert over situasjonen og sa ``Kan vi gjøre dette i en annen time, nå har vi matte''. Dette er et viktig poeng, for det innebærer at det er elever i klassen som faktisk ønsker å lære og ikke bare leke.
-%
-%Gjennom bruk av klassekontrakten har læreren åpenbart brukt mye tid og energi på å tenke på hvordan klassemiljøet kan forbedres. Det er ingen tvil om at når hun først får oppmerksomheten og trigger nysgjerrigheten til elevene, så er de i stand til å lytte og lære. Da hun spurte en elev om hva arealet ble, og brukte litt tid på å tenke på riktig svar, begynte klassen å le litt.
-%
-%Det blir også observert at mens den ene eleven sover, sier hun at eleven ikke kan være trøtt når man gjør matematikk. Dette er verdt å merke seg, da søvn henger dypt sammen med fysiologiske behov for optimal læring. 
-%
-%Det er generelt relativt lite dialog mellom elev og lærer i undervisningen. For å komme til ordet i timen beordrer hun oppmerksomhet med å hysje på elever. Hun øker også strengheten ved at hvis ikke elever rekker opp hånda under felles diskusjon, så får eleven anmerkning. Så er spørsmålet om denne autoritære måten å håndtere elevene på vil hjelpe dem å arbeide i faget.
-
-\section{Begrunnede forslag til forbedring av undervisningen}
-\label{sec:forbedringer}
-
-\subsection{Relasjoner og klassemiljø}
-
-%Et annet viktig spørsmål er hvordan relasjonen mellom lærer og elev påvirker motivasjonen. Læreren hysjer flere ganger på elevene, og elevene spøker samtidig med læreren og spiller musikk i undervisningen. Dette kan tyde på at læreren har utfordringer med å etablere tydelige rammer for undervisningen. I den andre videoen sover en elev, og læreren sier på en rolig måte at han må henge opp jakken. Det kan være flere grunner til at eleven sover i timen. Det kan for eksempel være mangel på søvn, noe som ikke nødvendigvis betyr at eleven ikke ønsker å lære. I stedet for å tolke atferden som manglende motivasjon, kan læreren undersøke hva som ligger bak. 
-
-% Her må læreren gå virkelig til verks for å bli kjent med elevene både i og utenfor klasserommet. Hvis en elev ofte sover i timen, kan læreren ta en prat med eleven og spørre om hva han gjør på kvelden, hvordan han sover, og om det er noe som gjør det vanskelig å møte uthvilt på skolen. 
-% Hvis man følger Maslows behovspyramide, vil man først søke å dekke fysiologiske behov, trygghet og tilhørighet før man frivillig oppsøker intellektuelle behov. Man kan derfor med fordel gå tidlig til verks dersom det er noe åpenbart man kan løse
-% nederst i pyramiden \parencite{skaalvik2021skolen}. Læreren bør spørre om trivsel, venner, hvordan de opplever skolen og hva de gruer seg til.  Også dette kan sees i syn av Maslows behovspyramide, da bygging av relasjon vil gi anerkjennelse og trygghet i klasserommet som senere er et godt verktøy for videre utvikling.
-% 
-% Elevene må kunne oppleve at det de sier blir tatt seriøst. Dersom elevene opplever at ideene deres blir møtt med respekt, kan det skape et tryggere læringsmiljø. Dette er særlig viktig i matematikk, hvor elever ofte må prøve seg frem og gjøre feil.
-% Forskning har vist at for et godt læremiljø, så er det viktig at elevene viser troverdighet til læreren i form av at deres ideer blir mottatt seriøst og at eventuell diskusjon er basert på faglig begrunnelse og ikke som individ \parencite{ucar}.
-% Dette er også viktig for danning av eleven, da dette skaper en demokratisk platform i klasserommet der hver mening skal bli hørt og man sammen skal utvikle egen og hverandres læring. 
-% Spesielt er dette essensielt ved elevenes valg om å forstyrre i timen, da man potensielt kan påvirke andre enn seg selv \parencite{werler2024}. I videoen kan man blant annet observere at enkelte elever er ufokuserte og lager støy i klasserommet. Som reaksjon sier en annen elev «nå har vi matte», og da er det viktig at man som demokratisk individ i klassen ikke bestemmer fokuset for resten av klassen.
-%   
-
-
-
-\subsection{Individuell opplæring}
-% Hva er det som får disse elevene til å yte høy innsats i timen? Målorientering handler om at elever har ulike grunner til å arbeide med skolefag, og dermed ulike grunner til å yte høy eller lav innsats. I denne sammenhengen kan vi skille mellom læringsorientering og egoorientering. En læringsorientert elev er opptatt av å utvikle egen kompetanse og lære av feil. Eleven søker optimale utfordringer og ser på feil som noe man kan lære av. Forskning har vist at læringsorientert motivasjon kan bidra til større utholdenhet når eleven møter utfordrende problemer \parencite{skaalvik2026}.
-% 
-% Ved egoorientering står eleven selv mer i sentrum. Eleven arbeider for å bli positivt vurdert av andre eller for å være blant de beste. Eleven er ute etter å demonstrere kompetanse og legger større vekt på sosial sammenligning. Feil kan derfor
-% oppfattes som truende, og eleven kan lettere gi opp når oppgaven blir vanskelig \parencite{skaalvik2026}. Sett fra lys av Covingtons teori om selvverd, så viser det seg at egne evner, gode prestasjoner og personlig suksess har avgjørende betydning
-% for selvverd og videre motivasjon. Derfor må undervisningen tilpasses elevenes forutsetninger og ståsted, som potensielt kan være en strategi for å bygge opp motivasjon og selvverd. Her er det også viktig å dempe
-% elevenes tendenser til sosial sammenligning konkurranse, da man individuelt stiller på forskjellige plan og utfordringer og ofte er ikke alle vinnere \parencite{skaalvik2021skolen}.   
-% 
-% Å legge til rette for et godt læringsmiljø, der ingen spørsmål er dumme, er derfor viktig for å fremme nysgjerrighet i klassen. Dersom elevene opplever at det er trygt å komme med forslag og svare feil, kan det bli lettere å delta aktivt i matematikkundervisningen. En læringsorientert kultur kan dermed bidra til at elevene ser feil som en naturlig del av læringen, fremfor noe som bør unngås. Dog bør man være oppmerksom på at spørsmål fra enkeltelever kan skape reaksjoner i klassen. Som
-% klasseleder er det derfor viktig å håndtere slike reaksjoner på en måte som ikke bidrar til at det skjer igjen. Dersom slike reaksjoner oppstår, bør de tas opp tidlig for å hindre at det utvikler seg til mobbing, noe som kan ha en negativ innvirkning
-% på læringsmiljøet \parencite{werler2024}.
 
 
 
@@ -760,5 +545,6 @@ være svakere elever i rommet som både har lav utholdenhet og sliter med grunnl
 \printbibliography[heading=bibintoc,title={Referanser}]
 
 \input{vedlegg-undervisningsplan}
+\input{vedlegg-teoretiske-modeller}
 
 \end{document}

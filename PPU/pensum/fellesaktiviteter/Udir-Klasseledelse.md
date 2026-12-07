@@ -40,8 +40,8 @@ Refleksjonsspørsmål:
 - Hva kjennetegner et klasserom hvor alle elever er inkludert og opplever tilhørighet?
 - Hva er de viktigste handlingene fra deg for at elevene skal oppleve klasserommet og skolen som trygg og god?
 Elevmedvirkning må prege skolens praksis. Elevene skal både medvirke og ta medansvar i læringsfellesskapet som de skaper sammen med lærerne hver dag. Elever tenker, erfarer og lærer i samspill med andre gjennom læringsprosesser, kommunikasjon og samarbeid. [Overordnet del 3.1](https://www.udir.no/lk20/overordnet-del/3.-prinsipper-for-skolens-praksis/3.1-et-inkluderende-laringsmiljo/)
-Det er skolens ansvar at elevene kan bidra og medvirke ut fra alder og forutsetninger. Å se på elevene som ressurser og viktige bidragsytere handler om at voksne justerer og bruker elevenes innspill på en måte som forbedrer og utvikler praksis. Elevene bør oppleve reell innflytelse både i det faglig og det sosiale arbeidet. 
- 
+Det er skolens ansvar at elevene kan bidra og medvirke ut fra alder og forutsetninger. Å se på elevene som ressurser og viktige bidragsytere handler om at voksne justerer og bruker elevenes innspill på en måte som forbedrer og utvikler praksis. Elevene bør oppleve reell innflytelse både i det faglig og det sosiale arbeidet.
+
 Elevmedvirkning kan handle om alt fra elevrådsmøter til hvordan elevens førforståelse brukes som inngang til læringsaktiviteter. Like viktig er de små justeringer du tar i daglige møter som handler om å lytte til elevenes innspill og tanker. Elever som trekkes aktiv med vil utvikle en rikere forståelse av sin læring og strategivalg.
 
 Det finnes mange måter å involvere elevene på. Klassedialog, elevsamtaler, loggbok, chat eller gruppesamtaler er noen eksempler. Også gjennom nikk og smil, anerkjennelse og små kommentarer viser du at du tar elevene på alvor og lytter. De korte småsamtalene kan ofte ha like stor betydning og verdi som de lange og strukturerte samtalene.
