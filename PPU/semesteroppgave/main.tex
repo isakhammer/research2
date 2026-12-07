@@ -14,6 +14,7 @@
 \usepackage{tikz}
 \IfFileExists{phvr8t.tfm}{\usepackage[scaled=0.95]{helvet}}{}
 \usepackage{mathtools}
+\usepackage{empheq}
 \newtagform{oppgave}[\textbf]{}{)}
 
 % Referanser
@@ -179,30 +180,32 @@ svaret. Den gule lappen hadde to funksjoner; først at de ble tvungen til å ten
 
 \begingroup
 \usetagform{oppgave}
-\begin{align}
+\begin{empheq}[left=\text{Tavleundervisning}\quad\empheqlbrace]{align}
     & \frac{4x}{x} \tag{1a}\label{eq:1a} \\
-    & \frac{x(x+1)}{(x+1)} \tag{1b}\label{eq:1b} \\
+    & \frac{x(x+1)}{(x+1)} \tag{1b}\label{eq:1b}
+\end{empheq}
+\begin{empheq}[left=\text{Gul-lapp}\quad\empheqlbrace]{align}
     & \frac{x^2 + x}{x+1} \tag{1c}\label{eq:1c}
-\end{align}
+\end{empheq}
 \endgroup
 
 Elevene ble da satt til å forenkle oppgaven, 
 \begingroup
 \usetagform{oppgave}
-\begin{align}
+\begin{empheq}[left=\text{Vertikal tavle}\quad\empheqlbrace]{align}
     & \frac{x^2 + 2x + 1}{x+1} \tag{1d}\label{eq:1d}
-\end{align}
+\end{empheq}
 \endgroup
 på såkalt vertikal tavle \parencite{fossum2023vertikale} med to og to i 20 minutter frem til pausen.  
 
 I andre time gikk vi frem på samme måte for å introdusere produktregelen, med følgende progresjon,  
 \begingroup
 \usetagform{oppgave}
-\begin{align}
+\begin{empheq}[left=\text{Tavleundervisning}\quad\empheqlbrace]{align}
     & 4x = 0, \tag{2a}\label{eq:2a} \\
     & 4(x-1) = 0, \tag{2b}\label{eq:2b} \\
     & (x-1)(x-1)= 0 \tag{2c}\label{eq:2c}
-\end{align}
+\end{empheq}
 \endgroup
 
 Dette ble gjennomført med klassisk tavle undervisning. Før de siste 20 min av undervisningsopplegget, skulle løse tilsvarende oppgaver i boken. 
@@ -214,11 +217,17 @@ Dette ble gjennomført med klassisk tavle undervisning. Før de siste 20 min av 
 \label{sec:analyse-observasjoner}
 
 
-\subsection*{Har fokus på regnerekkefølge gjort det vanskeligere for elevene å faktorisere?}%
+\subsection*{Har fokus på regnerekkefølge i grunnskolealgebra gjort det vanskeligere for elevene å faktorisere?}%
 \label{sub:generelt_litt_svake_regneferdigheter}
 
-Det som var spennende, var at mange av elevene fint kunne forstå at $\frac{4}{4} = 1$, men også at $\frac{4x}{x} = 4$. Det som var et abstrakt hopp for mange, var å kunne godta at $x\frac{x-1}{x} = x-1$. Dette ga en indikasjon på at mange av dem
-hadde en mindre dyp forståelse av brøk enn antatt, når variabler og parenteser ble blandet inn. Omsider er de fleste enig at når man setter inn tall for $x$, ser de at regnestykket blir riktig. De kunne kontrollere likheten for bestemte
+Det som var spennende, var at mange av elevene fint kunne forstå at $\frac{4}{4} = 1$, men også at $\frac{4x}{x} = 4$. Det som var et abstrakt hopp for mange var å kunne godta, men også resonnere seg til hvorfor 
+\begin{equation*}
+x \cdot \frac{( x-1 )}{x} = \frac{ x}{x}\cdot  (x-1) = x-1.
+\end{equation*}
+For eksempel 
+
+
+Dette ga en indikasjon på at mange av dem hadde en mindre dyp forståelse av brøk og algebra enn antatt, spesielt i det når variabler og parenteser ble blandet inn. Omsider var de fleste elevene enig at når man setter inn tall for $x$, observerer regnestykket blir riktig. De kunne kontrollere likheten for bestemte
 tallverdier, men hadde vanskeligere for å forstå hvorfor den gjaldt for alle $x$. Dette  kan knyttes til symbol- og formalismekompetanse, som blant annet innebærer å kunne avkode og tolke matematisk symbolspråk \parencite{NissJensen2002}.      
 
 Da vi presenterte oppgave~\eqref{eq:1c}, skulle hver elev regne hver for seg på en gul lapp. Her kom det frem at mange elever ikke så at de kunne trekke ut $x$ som en felles faktor, slik at $x^{2} + x = x(x+1)$, og så bruke forkortingene vi hadde diskutert tidligere.
@@ -241,6 +250,62 @@ Noen elever stilte seg kritiske til hvordan man på forhånd kan vite at man ska
 
 % Med utgangspunkt i figur~\ref{fig:matematiske-kompetanser}, basert på \textcite{NissJensen2002}, kan dette gjerne knyttes til venstresiden av skjemaet.
 
+
+
+
+
+
+\subsection*{Tavleundervisning, Gul lapp og Vertikal tavle}%
+\label{sub:tavleundervisning_gul_lapp_og_vertikal_tavle}
+
+
+\begin{tcolorbox}
+    Koble til klasseledelse med relasjonsbygging og planlagt mestring! 
+
+\end{tcolorbox}
+
+God læring forutsetter god struktur og et godt læringsfellesskap,     
+
+Gjennom undervisningsøkten gikk vi gjennom hovedsaklig tre stk merkbare undervisningsmetoden. I prinsippet er det flere grunner til å ha mange metoder under beltet.
+
+Først er det viktig at vi har variasjon i undervisningen.   
+
+
+
+
+\begin{itemize}
+    \item \textbf{Tavleundervisning}  
+Ausubels deduktive teori, der vi prøver så sikte Mer fokus på formiddellæring på en systematisk måte. Var egentlig her jeg som lærer vi også så at mange av de slet litt algebra.
+
+
+
+\item \textbf{Vertikal tavle} : Her er Kommunikasjonkompetanse, og Utforskning et stort steg .
+Er lærermetoden som elevene foretrekker, da den er sosial. Den metoden der elevene får testet flest kompetanser, for eksempel må elevene både kunne beskrive resonnere sin tankegang, men også kunne kommunisere denne på en fornuftig måte vel hjelp av symbol- og
+formalisme for at medeleven skal kunne forstå det. Elevene bruker også tid å går rundt å ser på andres løsninger, og om notasjonen er der den skal være. En stor ulempe med denne metoden er at mange elever kan "gjemme seg", om de ikke forstår noe
+eller synes det er kjedelig. På den andre siden kan flinke elever løse problemer i et mye høyere tempo enn sin medelev, og da kan føre til and medeleven får mindre gevinst
+\parencite[59, 72]{vederhus2025differensiering}.  
+
+Om man kjører denne undervisningsformen over tid kan faktisk svake elever falle av   
+    
+\item \textbf{Gul lapp, og egne oppgaver}  
+Utforsking, på egen hånd. Egentlig blir eleven tungen til å tenke selv. I motsetning til vertikal tavle, så vil det med egne oppgaver tvinge elevene svare på matematikken selv uten hjelp.    
+\end{itemize}
+
+Derfor (spesielt for svake elever) kan å etterstrebe dybdelæring være potensiell fremgangsmåte. Utdanningsdirektoratets definisjon av dybdelæring er følgende:
+
+\begin{quote}
+«Dybdelæring er å gradvis utvikle kunnskap og varig forståelse av begreper, metoder og sammenhenger i fag og mellom fagområder. Det innebærer at vi reflekterer over egen læring og bruker det vi har lært på ulike måter i kjente og ukjente situasjoner, alene eller sammen med andre.» \parencite[avsn.\ 2]{udir2025dybdelaering}
+\end{quote}
+
+For å oppnå dybdelæring, så ligger i prinsippet fokuser induktiv læring der man skal utforske og finne ut av selv. Et viktig punkt her er at utforskning, om vanskelighetsgraden ikke er for høy, gir en god plattform for mestring, da eleven selv finner ut av løsningen. Utforskning er også en
+arena der læringen skjer innen Vygotskij's nærmeste utviklingssone (Skolen som læringsarena SKaalvik side 125). Derfor er det viktig å passe på at vanskeligshetsgraden ikke er for komplisert.
+
+
+I vertikal tavle blir sett i godt lys med tanke på kulturperspektivet. Her er nærmere forbundet med relasjonelle og dialogiske aspekter. Kulturperspektivet kjennetegnes av en elevorientert ledelse der samspill og kommunikasjon er sentralt, noe som
+passer utmerket med Vigotsky teori. I denne undervisningsformen opplevde jeg også at elevene tok selv ansvar for egen læring, de deltok i en klassekultur der alle sammen skulle forstå oppgaven.  Innen vertikal tavle observerte vi også en del at
+elevene tittet på naboene, og diskuterte hvorfor det de gjorde var riktig.    
+
+
 \subsection*{Tilpasset opplæring}%
 \label{sub:tilpasset_opplaering}
 
@@ -250,8 +315,6 @@ Kommunen og fylkeskommunen skal sørgje for at opplæringa er tilpassa, det vil 
 \parencite[\S~11-1]{opplaeringslova2023}
 \end{quote}
 Åpenbart betyr dette at vi må ta hensyn til disse to elevenes behov, da jeg ser at den generelle undervisningen passet godt for nivået for resten av klassen.
-
-
 
 % Flink elev
 \subsubsection*{Den sterke eleven}%
@@ -291,62 +354,10 @@ produktregelen og faktorisering, så kan man vise hovedpoenget med meget simple 
 Det som er utrolig essensielt er at om en svak elev faller ut i en tidlig fase, vil vanskeligere kunne løse oppgaver i dybden. Faget vil oppleves da gjerne overveldende, og motivasjonen kan synke kraftig og kan forsterkes av matematikkangst
 \parencite{aaslund2026matematikkfagets}. 
 
-Mange mener dybdelæring et pedagogisk filosofi som kan være en fin fremgangsmåte som bør etterstrebes. 
-Utdanningsdirektoratets definisjon av dybdelæring er følgende:
+For elever som henger bak i faget, så er det faktisk blitt argumentert for at svakere elever bør ha mer pugging. Og at det er en utbredt
+oppfatning at økt forståelse for et konsept fører til bedre hukommelse, men det er mye som tyder på at årsakssammenhengen går like mye andre veien. Sterkere minner gjøre det lettere å forstå operasjoner \parencite{aaslund2026matematikkfagets}.
 
-\begin{quote}
-«Dybdelæring er å gradvis utvikle kunnskap og varig forståelse av begreper, metoder og sammenhenger i fag og mellom fagområder. Det innebærer at vi reflekterer over egen læring og bruker det vi har lært på ulike måter i kjente og ukjente situasjoner, alene eller sammen med andre.» \parencite[avsn.\ 2]{udir2025dybdelaering}
-\end{quote}
-
-For å oppnå dybdelæring, så er det meget fokuser på induktiv læring der man skal utforske og finne ut av selv. For elever som henger bak i faget, så er det faktisk blitt argumentert for at svakere elever bør ha mer pugging. Og at det er en utbredt
-oppfatning at økt forståelse for et konsept fører til bedre hukommelse, men det er mye som tyder på at årsakssammenhengen går like mye andre veien. Sterkere minner gjøre det lettere å forstå operasjoner \parencite{aaslund2026matematikkfagets}.  Det
-vil si for å gi denne eleven mestring, kan det faktisk heller være en strategi å gi den en stor mengde lette oppgaver og få dem til å se sammenheng steg for steg.      
-
-
-
-\subsection*{Tavleundervisning, Gul lapp og Vertikal tavle}%
-\label{sub:tavleundervisning_gul_lapp_og_vertikal_tavle}
-
-\begin{tcolorbox}
-    Koble til klasseledelse og relasjonsbygging! 
-
-    Variasjoner i undervisning: hovedgrunnen er at man angriper forskjellige matematiske kompetanser. Som skrevet i  , har vi både 
-\end{tcolorbox}
-
-God læring forutsetter god struktur og et godt læringsfellesskap,     
-
-\begin{itemize}
-    \item Strukturperspektivet kjennetegnes av en ledelse basert på tydelige regler. Undervisningen ledes av læreren, lærestoff formidles på en strukturert måte og læreren framstår som leder med klare forventninger til elevene. Læreren legger forholdene til rette gjennom etablerte rutiner og en klar organisering av undervisningen.
-    \item Kulturperspektivet er nærmere forbundet med relasjonelle og dialogiske aspekter. Kulturperspektivet kjennetegnes av en elevorientert ledelse der samspill og kommunikasjon er sentralt. 
-    \item  Læringsperspektivet:  Fagdigdatikk der lærerens valg av lærestoff, undervisningsmetoder og prioritering av aktiviteter vil påvirke læringen både hos enkeltelevene og for hele klassen. Og i dette tilfellet er det viktig da matematikk består
-        av vesentlig forskjellige faglige og sosiale kompetanser, se \cite{NissJensen2002} vist i Figur \ref{fig:matematiske-kompetanser}.
-\end{itemize}
-
-Gjennom undervisningsøkten gikk vi gjennom hovedsaklig tre stk merkbare undervisningsmetoden. I prinsippet er det flere grunner til å ha mange metoder under beltet.
-
-Først er det viktig at vi har variasjon i undervisningen. Dette kan argumenteres i  
-
-
-
-
-\begin{itemize}
-    \item \textbf{Tavleundervisning}  
-Ausubels deduktive teori, der vi prøver så sikte Mer fokus på formiddellæring på en systematisk måte. Var egentlig her jeg som lærer vi også så at mange av de slet litt algebra
-
-
-\item \textbf{Vertikal tavle} : kommunikasjonkompetanse.
-Er lærermetoden som elevene foretrekker, da den er sosial. Den metoden der elevene får testet flest kompetanser, for eksempel må elevene både kunne beskrive resonnere sin tankegang, men også kunne kommunisere denne på en fornuftig måte vel hjelp av symbol- og
-formalisme for at medeleven skal kunne forstå det. Elevene bruker også tid å går rundt å ser på andres løsninger, og om notasjonen er der den skal være. En stor ulempe med denne metoden er at mange elever kan "gjemme seg", om de ikke forstår noe
-eller synes det er kjedelig. På den andre siden kan flinke elever løse problemer i et mye høyere tempo enn sin medelev, og da kan føre til and medeleven får mindre gevinst
-\parencite[59, 72]{vederhus2025differensiering}.  
-
-Om man kjører denne undervisningsformen over tid kan faktisk svake elever falle av   
-    
-\item \textbf{Gul lapp, og egne oppgaver}  
-Utforsking, på egen hånd. Egentlig blir eleven tungen til å tenke selv. I motsetning til vertikal tavle, så vil det med egne oppgaver tvinge elevene svare på matematikken selv uten hjelp.    
-
-\end{itemize}
-
+Det vil si for å gi denne eleven mestring, kan det faktisk heller være en strategi å gi den en stor mengde lette oppgaver og få dem til å se sammenheng steg for steg.      
 
 \section*{Konstruktivistiske teorier}% 
 
@@ -444,6 +455,19 @@ For å undersøke elevens aktuelle utviklingsnivå og nærmeste utviklingssone k
 \end{tcolorbox}
 
 
+\subsection*{Læringsperspektiv og klasseledelse}%
+\label{sub:laeringsperspektiv_og_klasseledelse}
+
+
+
+
+
+\begin{itemize}
+    \item Strukturperspektivet kjennetegnes av en ledelse basert på tydelige regler. Undervisningen ledes av læreren, lærestoff formidles på en strukturert måte og læreren framstår som leder med klare forventninger til elevene. Læreren legger forholdene til rette gjennom etablerte rutiner og en klar organisering av undervisningen.
+    \item Kulturperspektivet er nærmere forbundet med relasjonelle og dialogiske aspekter. Kulturperspektivet kjennetegnes av en elevorientert ledelse der samspill og kommunikasjon er sentralt. 
+    \item  Læringsperspektivet:  Fagdigdatikk der lærerens valg av lærestoff, undervisningsmetoder og prioritering av aktiviteter vil påvirke læringen både hos enkeltelevene og for hele klassen. Og i dette tilfellet er det viktig da matematikk består
+        av vesentlig forskjellige faglige og sosiale kompetanser, se \cite{NissJensen2002} vist i Figur \ref{fig:matematiske-kompetanser}.
+\end{itemize}
 
 
 
