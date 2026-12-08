@@ -298,6 +298,43 @@
       \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
       \endverb
     \endentry
+    \entry{kval2014utholdenhet}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=86da585829ba06e7fd290a3d8ed60d20}{%
+           family={Kval},
+           familyi={K\bibinitperiod},
+           given={Karl-Eirik},
+           giveni={K\bibinithyphendelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {NRK}%
+      }
+      \strng{namehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{fullhash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{bibnamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authorbibnamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authornamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authorfullhash}{86da585829ba06e7fd290a3d8ed60d20}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{5}
+      \field{title}{Utholdenhet som mangelvare}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
+      \endverb
+      \verb{url}
+      \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
+      \endverb
+    \endentry
     \entry{liljedahl2023tenkende}{book}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=795641ca6fab54c8e2125d379718ecdc}{%
@@ -1060,6 +1097,43 @@
       \endverb
       \verb{url}
       \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
+      \endverb
+    \endentry
+    \entry{kval2014utholdenhet}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=86da585829ba06e7fd290a3d8ed60d20}{%
+           family={Kval},
+           familyi={K\bibinitperiod},
+           given={Karl-Eirik},
+           giveni={K\bibinithyphendelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {NRK}%
+      }
+      \strng{namehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{fullhash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{bibnamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authorbibnamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authornamehash}{86da585829ba06e7fd290a3d8ed60d20}
+      \strng{authorfullhash}{86da585829ba06e7fd290a3d8ed60d20}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{5}
+      \field{title}{Utholdenhet som mangelvare}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
+      \endverb
+      \verb{url}
+      \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
       \endverb
     \endentry
     \entry{liljedahl2023tenkende}{book}{}

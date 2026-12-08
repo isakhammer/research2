@@ -262,10 +262,18 @@ Derfor (spesielt for svake elever) kan å etterstrebe dybdelæring være potensi
 «Dybdelæring er å gradvis utvikle kunnskap og varig forståelse av begreper, metoder og sammenhenger i fag og mellom fagområder. Det innebærer at vi reflekterer over egen læring og bruker det vi har lært på ulike måter i kjente og ukjente situasjoner, alene eller sammen med andre.» \parencite[avsn.\ 2]{udir2025dybdelaering}
 \end{quote}
 
+\begin{tcolorbox}
+    
+    \textbf{kladding} 
 For å oppnå dybdelæring, så ligger i prinsippet fokuser induktiv læring der man skal utforske og finne ut av selv. Et viktig punkt her er at utforskning, om vanskelighetsgraden ikke er for høy, gir en god plattform for mestring, da eleven selv finner ut av løsningen. Utforskning er også en
 arena der læringen skjer innen Vygotskijs nærmeste utviklingssone \parencite[p.~125]{skaalvik2021skolen}. Derfor er det viktig å passe på at vanskeligshetsgraden ikke er for høy.
+\end{tcolorbox}
 
-Her er Kommunikasjonkompetanse, og Utforskning et stort steg .
+
+% La oss se dybdelæring som et mål. Vi ønsker 
+
+% Vertikal tavle i syn av kultur. Passer det bra med kontekst i dybdelæring
+Her er kommunikasjonkompetanse, og utforskning et stort steg .
 Er lærermetoden som elevene foretrekker, da den er sosial. Den metoden der elevene får testet flest kompetanser, for eksempel må elevene både kunne beskrive resonnere sin tankegang, men også kunne kommunisere denne på en fornuftig måte vel hjelp av symbol- og
 formalisme for at medeleven skal kunne forstå det. Elevene bruker også tid å går rundt å ser på andres løsninger, og om notasjonen er der den skal være. En stor ulempe med denne metoden er at mange elever kan "gjemme seg", om de ikke forstår noe
 eller synes det er kjedelig. På den andre siden kan flinke elever løse problemer i et mye høyere tempo enn sin medelev, og da kan føre til and medeleven får mindre gevinst
@@ -291,7 +299,43 @@ Dette ga en indikasjon på at mange av dem hadde en mindre dyp forståelse av br
 Omsider var de fleste elevene enig at når man setter inn tall for variabelen, la oss si $x = 8$ eller $x = 99.9$ , ga regnestykket regnestykket mening. 
 De kunne kontrollere likheten for bestemte tallverdier, men hadde vanskeligere for å forstå hvorfor den gjaldt for alle $x$. Dette  kan knyttes til symbol- og formalismekompetanse, som blant annet innebærer å kunne avkode og tolke matematisk
 symbolspråk \parencite{NissJensen2002}. Mange elevene snakket også veldig mye med pizza-delingsanalogien, der hvis man har $1$ pizza og deler på $4 $ får man $\frac{1}{4}$. Da jeg er enig at denne analogien er veldig viktig, så er dette potensielt en
-sperre når både nevner og teller inneholder variabler. 
+sperre når både nevner og teller inneholder variabler. Andre problemer med analogien er at en delt pizza kan ha veldig forskjellige biter etter hvilken metode denne blir skjært, både i form av symmetri og areal, se figur \ref{fig:pizza-deling}.  
+
+\begin{figure}[htbp]
+    \centering
+    \begin{tikzpicture}[scale=1.05]
+        % Pizza delt i tre like sektorer med delelinjer gjennom sentrum.
+        \begin{scope}[xshift=-0.0cm]
+            \draw[thick] (0,0) circle (1.4cm);
+            \foreach \vinkel in {90,210,330} {
+                \draw[thick] (0,0) -- (\vinkel:1.4cm);
+            }
+            % \fill (0,0) circle (1.2pt);
+            \node[below=4pt] at (0,-1.4) {};
+        \end{scope}
+
+        \begin{scope}[xshift=-3.5cm]
+            \draw[thick] (0,0) circle (1.4cm);
+            \foreach \vinkel in {50,210,330} {
+                \draw[thick] (0,0) -- (\vinkel:1.4cm);
+            }
+            % \fill (0,0) circle (1.2pt);
+            \node[below=4pt] at (0,-1.4) {};
+        \end{scope}
+
+        % Pizza delt med to forskjøvede delelinjer som ikke går gjennom sentrum.
+\begin{scope}[xshift=3.5cm]
+    \draw[thick] (0,0) circle (1.4cm);
+    \draw[thick] (-1.3500, 0.3709) -- (1.3500, 0.3709);
+    \draw[thick] (-1.3500,-0.3709) -- (1.3500,-0.3709);
+    % \fill (0,0) circle (1.2pt);
+    \node[below=4pt] at (0,-1.4) {};
+\end{scope}
+    \end{tikzpicture}
+    \caption{ Tre måter å dele en pizza på tre stk. Tenker elevene fortsatt at $\frac{1}{3}$ gjelder for alle figurene? }
+    \label{fig:pizza-deling}
+\end{figure}
+
 
 Da vi presenterte oppgave~\eqref{eq:1c}, skulle hver elev regne hver for seg på en gul lapp. Her kom det frem at mange elever ikke så at de kunne trekke ut $x$ som en felles faktor, slik at $x^{2} + x = x(x+1)$, og så bruke forkortingene vi hadde diskutert tidligere.
 Dette er en indikasjon på at de i dette tilfellet har en instrumentell forståelse av brøk fremfor en relasjonell forståelse, der de har dypere innsikt i problemet.
@@ -311,10 +355,10 @@ x\frac{( x+1 )}{x+1} = \frac{x^2+x}{x+1}  \text{ og } (x-1)(x-1) = x^2-2x+1.
 
 Teoretisk kan vi her tenke oss at elevene først forsøkte å forstå oppgavene gjennom sine etablerte kunnskapsstrukturer om PEMDAS. Dette kalles assimilasjon: Nye erfaringer tolkes ved hjelp av eksisterende kunnskapsstrukturer. Når disse strukturene ikke strekker til, må de endres eller utvides. Denne læringsprosessen kalles akkommodasjon \cite[p. 53]{skaalvik2021skolen}. I dette tilfellet innebærer det å forstå at riktige regneoperasjoner ikke nødvendigvis gir en hensiktsmessig strategi, og at målet med oppgaven må styre valget av omskriving.
 
+Noen elever stilte seg kritiske til hvordan man på forhånd kan vite at man skal trekke ut $x$, og mente at dette var svært spesifikt. Men dette handler litt om elevens
+resonnementkompetanse og hvordan dette henger sammen i det å forstå et bevis. Med utgangspunkt i figur~\ref{fig:matematiske-kompetanser}, basert på \textcite{NissJensen2002}, kan dette gjerne knyttes til venstresiden av skjemaet hvor man skal både
+spørre og svare i matematikk.
 
-Noen elever stilte seg kritiske til hvordan man på forhånd kan vite at man skal trekke ut $x$, og mente at dette var svært spesifikt.     
-
-% Med utgangspunkt i figur~\ref{fig:matematiske-kompetanser}, basert på \textcite{NissJensen2002}, kan dette gjerne knyttes til venstresiden av skjemaet.
 
 
 
@@ -375,18 +419,28 @@ oppfatning at økt forståelse for et konsept fører til bedre hukommelse, men d
 Det vil si for å gi denne eleven mestring, kan det faktisk heller være en strategi å gi den en stor mengde lette oppgaver og få dem til å se sammenheng steg for steg.      
 
 
-\newpage
 \section*{Forbedring av undervisningsopplegget}%
 \addcontentsline{toc}{section}{Forbedring av undervisningsopplegget}
 \label{sec:forbedring_av_undervsiningsopplegget}
 
  Jeg syntes det var en suksessfull time, da jeg så på mange elever at de lærte mye. Det er innenfor å nevne at denne dobbeltimen, hadde høyt trykk med ny informasjon og elevene var utslitte mot slutten. Faktisk så var den ene eleven så sliten, at hun ble sur for at å bare si $x=0$ ikke var god nok løsning for problemet $x( x-1) = 0 $. Dette kan ha både gode og dårlige konsekvenser  
         \begin{itemize}
-            \item At hun blir irritert over at det er mer enn én løsning, er en god grunn til å tenke. Dette gir henne også trening i disiplin, i det å holde ut selv om det er frustrerende. Faktum er at man iblant kommer til et punkt der matematikk er
-                stressende, og at det iblant handler om å stå i det. Merk også at vi i denne timen har introdusert opptil flere abstrakte konsepter etter en lang dobbeltime, og at det er naturlig at man ikke vil være i stand til å prosessere informasjon.
-            \item En negativ konsekvens kan være at dette kan gå utover mestring. Mange lærere idag er redde for at elevene skal gå ut av en matematikktime med dårlig selvfølelse. Forskning viser at tro på mestring kan gjøre det mer sannsynlig at eleven
+            \item En negativ konsekvens kan være at dette kan gå utover mestring. At hun blir irritert over at det er mer enn én løsning til ligningen, er muligens en defensiv reaksjon på sin egen selvverd. Ifølge Covingtions teori om selvverd, der gode prestasjoner og mestring basert på egne evner er sentral om
+                elevens selvvurdering \parencite[p.~163]{skaalvik2021skolen}.
+                Mange lærere idag er derfor redde for at elevene skal gå ut av en matematikktime med dårlig selvfølelse. Forskning viser at tro på mestring kan gjøre det mer sannsynlig at eleven
                 prøver og holder ut, og at lave forventninger kan føre til at feil og uro tolkes som tegn på manglende evner (\cite{saedberg2026mestring}).    
+\item På en annen side mener jeg dette er en grunn til å tenke. Å være frustrert er trening i disiplin, i det å holde ut selv når ting ser vanskelig ut. Faktum er er at innen matematikk kommer man iblant til en barriere man må jobbe ekstra hardt for
+    å komme over, og den læreprosessen kan noen ganger være et kvantesprang i personlig matematisk forståelse. Merk også at vi i denne timen har introdusert opptil flere abstrakte konsepter etter en lang dobbeltime, og at det er naturlig at man ikke
+    vil være i stand til å prosessere all informasjon i samme grad som ungdomskolen. 
                 \end{itemize}
+
+
+                Det var åpenbart at siste 20 minuttene i boken egentlig var det man kan kalle "garbage" volum. Og med dette tenkes det på at elevene har allerede hatt en lang dag, og å få oppgaver for å prosessere oppgaver vi har gått gjennom var for
+                mange litt tungt. Klassen hadde også på dette tidspunktet gjort meget god innsats i begge dobbelttimene. Noen lektorer mener her at å bygge utholdenhet i matematikk er viktig, og derfor skal man alltid holde elevene travle med
+                oppgaver \parencite{kval2014utholdenhet}. I dette tilfellet mener jeg at elevene har allerede vist god selvdisiplin og utholdenhet allerede, og at tenkefokuset deres allerede er overbelastet.
+
+                Istedenfor å gi oppgaver i boken, så tror jeg heller jeg ville brukt tid på ekstra oppgaver for lett repetisjon av tidligere pensum på Kahoot eller grafiske oppgaver som kan løses på vertikale tavler. En ulempe med dette er at de vil
+                kreve ekstra med forberedelser. 
 
 
 
