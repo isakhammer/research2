@@ -298,6 +298,35 @@
       \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
       \endverb
     \endentry
+    \entry{liljedahl2023tenkende}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=795641ca6fab54c8e2125d379718ecdc}{%
+           family={Liljedahl},
+           familyi={L\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cappelen Damm}%
+      }
+      \strng{namehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{fullhash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{bibnamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authorbibnamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authornamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authorfullhash}{795641ca6fab54c8e2125d379718ecdc}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Å bygge tenkende klasserom}
+      \field{year}{2023}
+      \field{dateera}{ce}
+    \endentry
     \entry{lynum2015matte}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c7ff1cb4ff8e98cc69e10467be4b979a}{%
@@ -565,6 +594,43 @@
       \field{note}{S.~51, 139, 166 og 169}
       \field{title}{Skolen som læringsarena: Selvoppfatning, motivasjon, læring og livsmestring}
       \field{year}{2021}
+    \endentry
+    \entry{saedberg2026mestring}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=378f4dd27b38f5db2fd116b99d451593}{%
+           family={Sædberg},
+           familyi={S\bibinitperiod},
+           given={Leif\bibnamedelima Tore},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {UiS, Kunnskapssenter for utdanning}%
+      }
+      \strng{namehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{fullhash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{bibnamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authorbibnamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authornamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authorfullhash}{378f4dd27b38f5db2fd116b99d451593}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{11}
+      \field{title}{Hva styrker elevers tro på at de kan mestre matematikk og naturfag?}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
+      \endverb
+      \verb{url}
+      \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
+      \endverb
     \endentry
     \entry{tharp1988rousing}{book}{}
       \name{author}{2}{}{%
@@ -996,6 +1062,35 @@
       \verb https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029
       \endverb
     \endentry
+    \entry{liljedahl2023tenkende}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=795641ca6fab54c8e2125d379718ecdc}{%
+           family={Liljedahl},
+           familyi={L\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Cappelen Damm}%
+      }
+      \strng{namehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{fullhash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{bibnamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authorbibnamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authornamehash}{795641ca6fab54c8e2125d379718ecdc}
+      \strng{authorfullhash}{795641ca6fab54c8e2125d379718ecdc}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Å bygge tenkende klasserom}
+      \field{year}{2023}
+      \field{dateera}{ce}
+    \endentry
     \entry{lynum2015matte}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c7ff1cb4ff8e98cc69e10467be4b979a}{%
@@ -1263,6 +1358,43 @@
       \field{note}{S.~51, 139, 166 og 169}
       \field{title}{Skolen som læringsarena: Selvoppfatning, motivasjon, læring og livsmestring}
       \field{year}{2021}
+    \endentry
+    \entry{saedberg2026mestring}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=378f4dd27b38f5db2fd116b99d451593}{%
+           family={Sædberg},
+           familyi={S\bibinitperiod},
+           given={Leif\bibnamedelima Tore},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {UiS, Kunnskapssenter for utdanning}%
+      }
+      \strng{namehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{fullhash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{bibnamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authorbibnamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authornamehash}{378f4dd27b38f5db2fd116b99d451593}
+      \strng{authorfullhash}{378f4dd27b38f5db2fd116b99d451593}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{11}
+      \field{title}{Hva styrker elevers tro på at de kan mestre matematikk og naturfag?}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
+      \endverb
+      \verb{url}
+      \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
+      \endverb
     \endentry
     \entry{tharp1988rousing}{book}{}
       \name{author}{2}{}{%
