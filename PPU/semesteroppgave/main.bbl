@@ -169,6 +169,42 @@
       \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
       \endverb
     \endentry
+    \entry{gilje2022laeringsidentitet}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d999e79a84b263916d1673968f16023a}{%
+           family={Gilje},
+           familyi={G\bibinitperiod},
+           given={Øystein},
+           giveni={Ø\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oslo}%
+      }
+      \list{publisher}{1}{%
+        {Universitetsforlaget}%
+      }
+      \strng{namehash}{d999e79a84b263916d1673968f16023a}
+      \strng{fullhash}{d999e79a84b263916d1673968f16023a}
+      \strng{bibnamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authorbibnamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authornamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authorfullhash}{d999e79a84b263916d1673968f16023a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{30}
+      \field{isbn}{978-82-15-02512-4}
+      \field{month}{3}
+      \field{subtitle}{Elevmedvirkning i den digitale skolen}
+      \field{title}{Læringsidentitet}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
         {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
@@ -402,6 +438,43 @@
       \verb{url}
       \verb https://www.adressa.no/nyheter/trondelag/i/zr2W7K/en-av-tre-fikk-1-eller-2-i-matte
       \endverb
+    \endentry
+    \entry{maugestenolafsen2022matematikkdidaktikk}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=dc4f98423d3c2986c8a3411cb9bbe75c}{%
+           family={Maugesten},
+           familyi={M\bibinitperiod},
+           given={Marianne},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4dea4bf236d7a4ff00bae5b08f0c679a}{%
+           family={Olafsen},
+           familyi={O\bibinitperiod},
+           given={Audun\bibnamedelima Rojahn},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universitetsforlaget}%
+      }
+      \strng{namehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{fullhash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{bibnamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authorbibnamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authornamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authorfullhash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-82-15-05978-5}
+      \field{title}{Matematikkdidaktikk i klasserommet}
+      \field{year}{2022}
+      \field{dateera}{ce}
     \endentry
     \entry{NissJensen2002}{book}{}
       \name{editor}{2}{}{%
@@ -970,6 +1043,42 @@
       \verb https://www.fagsnakk.no/matematikk-og-naturfagene/tips-til-a-komme-i-gang-med-vertikale-tavler/
       \endverb
     \endentry
+    \entry{gilje2022laeringsidentitet}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d999e79a84b263916d1673968f16023a}{%
+           family={Gilje},
+           familyi={G\bibinitperiod},
+           given={Øystein},
+           giveni={Ø\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oslo}%
+      }
+      \list{publisher}{1}{%
+        {Universitetsforlaget}%
+      }
+      \strng{namehash}{d999e79a84b263916d1673968f16023a}
+      \strng{fullhash}{d999e79a84b263916d1673968f16023a}
+      \strng{bibnamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authorbibnamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authornamehash}{d999e79a84b263916d1673968f16023a}
+      \strng{authorfullhash}{d999e79a84b263916d1673968f16023a}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{30}
+      \field{isbn}{978-82-15-02512-4}
+      \field{month}{3}
+      \field{subtitle}{Elevmedvirkning i den digitale skolen}
+      \field{title}{Læringsidentitet}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
         {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
@@ -1203,6 +1312,43 @@
       \verb{url}
       \verb https://www.adressa.no/nyheter/trondelag/i/zr2W7K/en-av-tre-fikk-1-eller-2-i-matte
       \endverb
+    \endentry
+    \entry{maugestenolafsen2022matematikkdidaktikk}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=dc4f98423d3c2986c8a3411cb9bbe75c}{%
+           family={Maugesten},
+           familyi={M\bibinitperiod},
+           given={Marianne},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4dea4bf236d7a4ff00bae5b08f0c679a}{%
+           family={Olafsen},
+           familyi={O\bibinitperiod},
+           given={Audun\bibnamedelima Rojahn},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Universitetsforlaget}%
+      }
+      \strng{namehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{fullhash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{bibnamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authorbibnamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authornamehash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \strng{authorfullhash}{b9850d53b4c6f8dbcbac6124e7f47fd5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-82-15-05978-5}
+      \field{title}{Matematikkdidaktikk i klasserommet}
+      \field{year}{2022}
+      \field{dateera}{ce}
     \endentry
     \entry{NissJensen2002}{book}{}
       \name{editor}{2}{}{%

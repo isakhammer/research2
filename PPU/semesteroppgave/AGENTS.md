@@ -40,6 +40,39 @@
   LaTeX-kode i `vedlegg-undervisningsplan.tex`, ikke innlimte PDF-sider.
 - Behold det avtalte oppsettet med hele undervisningsplanen samlet på én A4-side.
 
+## Nøyaktig ordtelling
+
+- Når brukeren ber om ordtelling, skal det telles ord i kapittel 1, 2 og 3 i
+  `main.tex`, det vil si de tre første hovedseksjonene i dokumentet. I den
+  nåværende strukturen er dette seksjonene `Innledning og presentasjon av
+  problemstillingen`, `Analyse av undervisningsmetodene` og `Forbedring av
+  undervisningsopplegget`.
+- Ikke ta med forsiden, oppgaveteksten, innholdsfortegnelsen, delen
+  `Konstruktivistiske teorier`, referanselisten eller noen av vedleggene.
+  Avgrens tellingen etter dokumentets hovedoverskrifter, ikke etter tilfeldige
+  sidetall, siden kapittelgrenser kan flytte seg ved kompilering.
+- Bruk den ferdig kompilerte PDF-en som grunnlag for tellingen. Ikke tell ord
+  direkte i LaTeX-kilden, fordi kommandoer, etiketter, kommentarer og
+  bibliografinøkler da kan bli telt som om de var synlig tekst.
+- Tell synlige ord i brødteksten i kapittel 1–3, inkludert sitater og
+  litteraturhenvisninger i teksten. Ikke tell LaTeX-kommandoer, ligninger,
+  ligningsnumre, figur- og tabellnumre, sidetall, eller referanselisten.
+  Figur- og tabelltekster skal bare tas med dersom de er en del av kapittel
+  1–3 og består av vanlig synlig tekst.
+- Kontroller resultatet med tekst hentet fra PDF-en, for eksempel
+  `pdftotext -layout main.pdf -`, og marker tydelig hvor opptellingen starter
+  og stopper. Rydd bort sidetall, gjentatte topptekster/bunntekster og andre
+  PDF-artefakter før ordene telles.
+- Bruk én konsekvent definisjon av ord: en sammenhengende tekstsekvens adskilt
+  av mellomrom teller som ett ord, mens rene symboler, ligninger og nummererte
+  etiketter ikke teller. Norske ord med bindestrek skal telles som ett ord.
+- Oppgi alltid delsum for kapittel 1, kapittel 2 og kapittel 3, samt totalen.
+  Oppgi også kort hva som er utelatt, slik at brukeren kan kontrollere at
+  tellingen følger avgrensningen.
+- Hvis PDF-teksten gir en tvetydig telling, kontroller manuelt mot den
+  gjengitte PDF-siden og forklar avviket. Ikke rapporter et omtrentlig tall som
+  om det var nøyaktig.
+
 ## Når brukeren ber om «fiks grammatikk»
 
 - Forespørselen gjelder semesteroppgavens `main.tex`, med mindre brukeren
