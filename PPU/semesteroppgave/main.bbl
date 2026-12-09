@@ -101,6 +101,37 @@
       \verb 10.31327/jme.v5i2.1230
       \endverb
     \endentry
+    \entry{codio2026pemdas}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c3232ca9d358a52099253928f009a642}{%
+           family={Codio},
+           familyi={C\bibinitperiod},
+           given={Rommel\bibnamedelima P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c3232ca9d358a52099253928f009a642}
+      \strng{fullhash}{c3232ca9d358a52099253928f009a642}
+      \strng{bibnamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authorbibnamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authornamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authorfullhash}{c3232ca9d358a52099253928f009a642}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ISA Journal of Multidisciplinary}
+      \field{number}{2}
+      \field{title}{Collaborative Calculation: Fixing PEMDAS Pitfalls with Sequential Problem Relay}
+      \field{volume}{3}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.5281/zenodo.19558052
+      \endverb
+    \endentry
     \entry{fossum2023vertikale}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c463a2d29d14787897d03d77e3bfd91c}{%
@@ -338,6 +369,54 @@
       \endverb
       \verb{url}
       \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
+      \endverb
+    \endentry
+    \entry{lee2013pemdas}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=02b7e9268f258e44baa3d92f65a30b19}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jae\bibnamedelima Ki},
+           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=deb316b1fa816396b84a9f030b0d89e8}{%
+           family={Licwinko},
+           familyi={L\bibinitperiod},
+           given={Susan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed2df5d9196bfb0f80f2c1a70b4b6332}{%
+           family={Taylor-Buckner},
+           familyi={T\bibinithyphendelim B\bibinitperiod},
+           given={Nicole},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdf1a86359f0b14d205cefc76fc61307}
+      \strng{fullhash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{bibnamehash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{authorbibnamehash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{authornamehash}{bdf1a86359f0b14d205cefc76fc61307}
+      \strng{authorfullhash}{8cd7919720d21704510205ee6f6893ec}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Mathematics Education at Teachers College}
+      \field{number}{2}
+      \field{title}{Exploring Mathematical Reasoning of the Order of Operations: Rearranging the Procedural Component {PEMDAS}}
+      \field{volume}{4}
+      \field{year}{2013}
+      \field{pages}{73\bibrangedash 79}
+      \range{pages}{7}
+      \verb{urlraw}
+      \verb https://journals.library.columbia.edu/index.php/jmetc/article/download/633/79/2000
+      \endverb
+      \verb{url}
+      \verb https://journals.library.columbia.edu/index.php/jmetc/article/download/633/79/2000
       \endverb
     \endentry
     \entry{liljedahl2023tenkende}{book}{}
@@ -711,7 +790,7 @@
       \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
       \endverb
     \endentry
-    \entry{udir2025dybdelaering}{online}{}
+    \entry{udir2024klasseledelse}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=8dda77c7ea44b29934899fbfacc9b422}{%
            family={{Utdanningsdirektoratet}},
@@ -730,16 +809,16 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{day}{2}
+      \field{day}{3}
       \field{month}{7}
-      \field{title}{Dybdelæring}
-      \field{year}{2025}
+      \field{title}{Perspektiver på klasseledelse}
+      \field{year}{2024}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \verb https://www.udir.no/laring-og-trivsel/skolemiljo/fremme-et-godt-skolemiljo-og-forebygge-krenkelser/klasseledelse/perspektiver-pa-klasseledelse/
       \endverb
       \verb{url}
-      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \verb https://www.udir.no/laring-og-trivsel/skolemiljo/fremme-et-godt-skolemiljo-og-forebygge-krenkelser/klasseledelse/perspektiver-pa-klasseledelse/
       \endverb
     \endentry
     \entry{vederhus2025differensiering}{thesis}{}
@@ -906,6 +985,37 @@
       \verb 10.31327/jme.v5i2.1230
       \endverb
     \endentry
+    \entry{codio2026pemdas}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c3232ca9d358a52099253928f009a642}{%
+           family={Codio},
+           familyi={C\bibinitperiod},
+           given={Rommel\bibnamedelima P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c3232ca9d358a52099253928f009a642}
+      \strng{fullhash}{c3232ca9d358a52099253928f009a642}
+      \strng{bibnamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authorbibnamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authornamehash}{c3232ca9d358a52099253928f009a642}
+      \strng{authorfullhash}{c3232ca9d358a52099253928f009a642}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ISA Journal of Multidisciplinary}
+      \field{number}{2}
+      \field{title}{Collaborative Calculation: Fixing PEMDAS Pitfalls with Sequential Problem Relay}
+      \field{volume}{3}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.5281/zenodo.19558052
+      \endverb
+    \endentry
     \entry{fossum2023vertikale}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c463a2d29d14787897d03d77e3bfd91c}{%
@@ -1143,6 +1253,54 @@
       \endverb
       \verb{url}
       \verb https://www.nrk.no/ytring/utholdenhet-som-mangelvare-1.11722813
+      \endverb
+    \endentry
+    \entry{lee2013pemdas}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=02b7e9268f258e44baa3d92f65a30b19}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jae\bibnamedelima Ki},
+           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=deb316b1fa816396b84a9f030b0d89e8}{%
+           family={Licwinko},
+           familyi={L\bibinitperiod},
+           given={Susan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed2df5d9196bfb0f80f2c1a70b4b6332}{%
+           family={Taylor-Buckner},
+           familyi={T\bibinithyphendelim B\bibinitperiod},
+           given={Nicole},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdf1a86359f0b14d205cefc76fc61307}
+      \strng{fullhash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{bibnamehash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{authorbibnamehash}{8cd7919720d21704510205ee6f6893ec}
+      \strng{authornamehash}{bdf1a86359f0b14d205cefc76fc61307}
+      \strng{authorfullhash}{8cd7919720d21704510205ee6f6893ec}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Mathematics Education at Teachers College}
+      \field{number}{2}
+      \field{title}{Exploring Mathematical Reasoning of the Order of Operations: Rearranging the Procedural Component {PEMDAS}}
+      \field{volume}{4}
+      \field{year}{2013}
+      \field{pages}{73\bibrangedash 79}
+      \range{pages}{7}
+      \verb{urlraw}
+      \verb https://journals.library.columbia.edu/index.php/jmetc/article/download/633/79/2000
+      \endverb
+      \verb{url}
+      \verb https://journals.library.columbia.edu/index.php/jmetc/article/download/633/79/2000
       \endverb
     \endentry
     \entry{liljedahl2023tenkende}{book}{}
@@ -1516,7 +1674,7 @@
       \verb https://www.uis.no/nb/kunnskapssenter-for-utdanning/forskning/hva-styrker-elevers-tro-pa-at-de-kan-mestre-matematikk-og
       \endverb
     \endentry
-    \entry{udir2025dybdelaering}{online}{}
+    \entry{udir2024klasseledelse}{online}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=8dda77c7ea44b29934899fbfacc9b422}{%
            family={{Utdanningsdirektoratet}},
@@ -1535,16 +1693,16 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{day}{2}
+      \field{day}{3}
       \field{month}{7}
-      \field{title}{Dybdelæring}
-      \field{year}{2025}
+      \field{title}{Perspektiver på klasseledelse}
+      \field{year}{2024}
       \field{dateera}{ce}
       \verb{urlraw}
-      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \verb https://www.udir.no/laring-og-trivsel/skolemiljo/fremme-et-godt-skolemiljo-og-forebygge-krenkelser/klasseledelse/perspektiver-pa-klasseledelse/
       \endverb
       \verb{url}
-      \verb https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/
+      \verb https://www.udir.no/laring-og-trivsel/skolemiljo/fremme-et-godt-skolemiljo-og-forebygge-krenkelser/klasseledelse/perspektiver-pa-klasseledelse/
       \endverb
     \endentry
     \entry{vederhus2025differensiering}{thesis}{}
