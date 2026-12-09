@@ -66,6 +66,41 @@
       \verb 10.1177/0022487108324554
       \endverb
     \endentry
+    \entry{caniglia2020myfavorite}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3f6c052b28b220dcac7346d80a0e81be}{%
+           family={Caniglia},
+           familyi={C\bibinitperiod},
+           given={Joanne},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{fullhash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{bibnamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authorbibnamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authornamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authorfullhash}{3f6c052b28b220dcac7346d80a0e81be}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Mathematics Education}
+      \field{month}{12}
+      \field{number}{2}
+      \field{title}{Promoting self-reflection over re-teaching: Addressing students' misconceptions with {`My Favorite No'}}
+      \field{volume}{5}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{pages}{70\bibrangedash 79}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.31327/jme.v5i2.1230
+      \endverb
+    \endentry
     \entry{faldet2023vygotsky}{inbook}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=f86b1370bb0d645ec9ae04b5159d60ca}{%
@@ -938,6 +973,41 @@
       \range{pages}{19}
       \verb{doi}
       \verb 10.1177/0022487108324554
+      \endverb
+    \endentry
+    \entry{caniglia2020myfavorite}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3f6c052b28b220dcac7346d80a0e81be}{%
+           family={Caniglia},
+           familyi={C\bibinitperiod},
+           given={Joanne},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{fullhash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{bibnamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authorbibnamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authornamehash}{3f6c052b28b220dcac7346d80a0e81be}
+      \strng{authorfullhash}{3f6c052b28b220dcac7346d80a0e81be}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Mathematics Education}
+      \field{month}{12}
+      \field{number}{2}
+      \field{title}{Promoting self-reflection over re-teaching: Addressing students' misconceptions with {`My Favorite No'}}
+      \field{volume}{5}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{pages}{70\bibrangedash 79}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.31327/jme.v5i2.1230
       \endverb
     \endentry
     \entry{faldet2023vygotsky}{inbook}{}

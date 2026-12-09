@@ -4,7 +4,7 @@
 \contentsline {subsection}{\numberline {1.2}Presentasjon av undervisningopplegget }{3}{subsection.1.2}%
 \contentsline {section}{\numberline {2}Analyse av undervisningsmetodene}{5}{section.2}%
 \contentsline {section}{\numberline {3}Forbedring av undervisningsopplegget}{10}{section.3}%
-\contentsline {section}{Konstruktivistiske teorier}{10}{section*.41}%
+\contentsline {section}{Konstruktivistiske teorier}{11}{section*.41}%
 \contentsline {section}{Referanser}{14}{section*.43}%
 \contentsline {section}{Vedlegg A: Undervisningsplan}{16}{appendix.A}%
 \contentsline {section}{Vedlegg B: Teoretiske modeller}{17}{section*.44}%
