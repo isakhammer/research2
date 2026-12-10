@@ -1,11 +1,16 @@
 \babel@toc {norsk}{}\relax 
 \contentsline {section}{\numberline {1}Innledning og presentasjon av problemstillingen}{3}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Presentasjon av klassen }{3}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Presentasjon av undervisningopplegget }{3}{subsection.1.2}%
-\contentsline {section}{\numberline {2}Analyse av undervisningsmetodene}{5}{section.2}%
-\contentsline {section}{\numberline {3}Litt om tilpasset opplæring}{9}{section.3}%
-\contentsline {section}{\numberline {4}Forbedring av undervisningsopplegget}{10}{section.4}%
-\contentsline {section}{\numberline {5}Konklusjon}{11}{section.5}%
-\contentsline {section}{Referanser}{12}{section*.40}%
+\contentsline {subsection}{\numberline {1.1}Elevgruppen og læringskonteksten}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Undervisningsopplegget}{4}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Kompetansemål og læringsmål}{4}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Elevenes forkunnskaper og forutsetninger}{4}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Gjennomføring av undervisningen}{5}{subsection.1.5}%
+\contentsline {section}{\numberline {2}Analyse}{5}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Analyse av undervisningsmetodene}{6}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Elevenes algebraiske analogier, strategier og misoppfatninger }{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Litt om tilpasset opplæring}{9}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Forbedring av undervisningsopplegget}{10}{section.3}%
+\contentsline {section}{\numberline {4}Konklusjon}{11}{section.4}%
+\contentsline {section}{Referanser}{12}{section*.34}%
 \contentsline {section}{Vedlegg A: Undervisningsplan}{14}{appendix.A}%
-\contentsline {section}{Vedlegg B: Teoretiske modeller}{15}{section*.41}%
+\contentsline {section}{Vedlegg B: Teoretiske modeller}{15}{section*.35}%

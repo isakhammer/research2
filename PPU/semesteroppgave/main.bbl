@@ -637,40 +637,6 @@
       \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
       \endverb
     \endentry
-    \entry{opplaeringslova2023}{online}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=4c6b5d95c69ce4cc6e02b331894c7cc9}{%
-           family={{Opplæringslova}},
-           familyi={O\bibinitperiod}}}%
-      }
-      \list{organization}{1}{%
-        {Lovdata}%
-      }
-      \strng{namehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{fullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{bibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authorbibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authornamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authorfullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \field{sortinit}{O}
-      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{9}
-      \field{month}{6}
-      \field{title}{Lov om grunnskoleopplæringa og den vidaregåande opplæringa (LOV-2023-06-09-30)}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
-      \endverb
-      \verb{url}
-      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
-      \endverb
-    \endentry
     \entry{roed2025biological}{article}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=cd529eb7d62334ed7e4db9b6ebe65e06}{%
@@ -1519,40 +1485,6 @@
       \endverb
       \verb{url}
       \verb https://www.forskning.no/kjonn-og-samfunn-ntb-skole/jentene-gjor-det-fortsatt-bedre-enn-guttene-pa-skolen/1550280
-      \endverb
-    \endentry
-    \entry{opplaeringslova2023}{online}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=4c6b5d95c69ce4cc6e02b331894c7cc9}{%
-           family={{Opplæringslova}},
-           familyi={O\bibinitperiod}}}%
-      }
-      \list{organization}{1}{%
-        {Lovdata}%
-      }
-      \strng{namehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{fullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{bibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authorbibnamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authornamehash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \strng{authorfullhash}{4c6b5d95c69ce4cc6e02b331894c7cc9}
-      \field{sortinit}{O}
-      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{9}
-      \field{month}{6}
-      \field{title}{Lov om grunnskoleopplæringa og den vidaregåande opplæringa (LOV-2023-06-09-30)}
-      \field{year}{2023}
-      \field{dateera}{ce}
-      \verb{urlraw}
-      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
-      \endverb
-      \verb{url}
-      \verb https://lovdata.no/dokument/NL/lov/2023-06-09-30
       \endverb
     \endentry
     \entry{roed2025biological}{article}{}
