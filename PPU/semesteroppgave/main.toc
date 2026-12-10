@@ -13,4 +13,4 @@
 \contentsline {section}{\numberline {4}Konklusjon}{11}{section.4}%
 \contentsline {section}{Referanser}{12}{section*.34}%
 \contentsline {section}{Vedlegg A: Undervisningsplan}{14}{appendix.A}%
-\contentsline {section}{Vedlegg B: Teoretiske modeller}{15}{section*.35}%
+\contentsline {section}{Vedlegg B: De åtte matematiske kompetansene}{15}{section*.35}%
