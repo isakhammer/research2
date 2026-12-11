@@ -205,6 +205,45 @@
       \field{year}{2022}
       \field{dateera}{ce}
     \endentry
+    \entry{haland2018modelltekster}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7ab7ff3f3138bd74c0f92330d66f49df}{%
+           family={Håland},
+           familyi={H\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{fullhash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{bibnamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authorbibnamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authornamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authorfullhash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5}
+      \field{journaltitle}{Acta Didactica Norge}
+      \field{number}{1}
+      \field{title}{Hvordan samtaler lærer og elever om modelltekster? Et bidrag til modelltekstdidaktikken}
+      \field{volume}{12}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.5617/adno.4820
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5617/adno.4820
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5617/adno.4820
+      \endverb
+    \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
         {{un=1,uniquepart=given,hash=e899137742acc3afb6b8640a5fac3025}{%
@@ -1054,6 +1093,45 @@
       \field{title}{Læringsidentitet}
       \field{year}{2022}
       \field{dateera}{ce}
+    \endentry
+    \entry{haland2018modelltekster}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7ab7ff3f3138bd74c0f92330d66f49df}{%
+           family={Håland},
+           familyi={H\bibinitperiod},
+           given={Anne},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{fullhash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{bibnamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authorbibnamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authornamehash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \strng{authorfullhash}{7ab7ff3f3138bd74c0f92330d66f49df}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5}
+      \field{journaltitle}{Acta Didactica Norge}
+      \field{number}{1}
+      \field{title}{Hvordan samtaler lærer og elever om modelltekster? Et bidrag til modelltekstdidaktikken}
+      \field{volume}{12}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.5617/adno.4820
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5617/adno.4820
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5617/adno.4820
+      \endverb
     \endentry
     \entry{jensen2026pisa}{book}{}
       \name{author}{6}{}{%
