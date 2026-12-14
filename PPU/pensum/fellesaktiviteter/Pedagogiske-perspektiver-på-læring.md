@@ -42,4 +42,4 @@ Plasseringen er gjengitt som en oversikt, ikke som en entydig kobling mellom hve
 
 ## Lokalt lagrede filer
 
-- [Werler - Perspektiver på læring (PDF)](forelesninger/Werler-Perspektiver-p%C3%A5-l%C3%A6ring.pdf)
+- [Werler - Perspektiver på læring (PDF)](forelesninger/Felles-Seminar-4-Werler-Perspektiver-p%C3%A5-l%C3%A6ring.pdf)

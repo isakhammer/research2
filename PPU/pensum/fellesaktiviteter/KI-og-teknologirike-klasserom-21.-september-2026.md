@@ -30,5 +30,5 @@ Foreleseren ønsker studentene lykke til med praksis og inviterer til tilbakemel
 
 ## Lokalt lagrede filer
 
-- [Gilje 2026 - Læring og klasseledelse i teknologirike klasserom (PDF)](forelesninger/Gilje-2026-L%C3%A6ring-og-klasseledelse-i-teknologirike-klasserom.pdf)
+- [Gilje 2026 - Læring og klasseledelse i teknologirike klasserom (PDF)](forelesninger/Felles-Seminar-6-Uke-39-Gilje-2026-L%C3%A6ring-og-klasseledelse-i-teknologirike-klasserom.pdf)
 - [Teo 2019 - Teaching for the 21st century - A case for dialogic pedagogy (PDF)](litteratur/Teo-2019-Teaching-for-the-21st-century-A-case-for-dialogic-pedagogy.pdf)

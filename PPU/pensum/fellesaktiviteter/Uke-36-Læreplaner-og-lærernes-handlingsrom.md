@@ -26,4 +26,4 @@ Her er noe du kan gjøre for å forberede deg til forelesningen. Gjør deg kjent
 
 ## Lokalt lagrede filer
 
-- [Korbøl 2026 - Læreplaner og lærernes handlingsrom (PDF)](forelesninger/Korb%C3%B8l-2026-L%C3%A6replaner-og-l%C3%A6rernes-handlingsrom.pdf)
+- [Korbøl 2026 - Læreplaner og lærernes handlingsrom (PDF)](forelesninger/Felles-Uke-36-Korb%C3%B8l-2026-L%C3%A6replaner-og-l%C3%A6rernes-handlingsrom.pdf)

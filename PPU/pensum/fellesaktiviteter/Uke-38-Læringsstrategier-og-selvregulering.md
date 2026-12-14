@@ -32,4 +32,4 @@ Ida Hatlevik er professor i pedagogikk ved ILS. Hun forsker blant annet på fakt
 
 ## Lokalt lagrede filer
 
-- [Hatlevik 2026 - Læringsstrategier og selvregulert læring (PDF)](forelesninger/Hatlevik-2026-L%C3%A6ringsstrategier-og-selvregulert-l%C3%A6ring.pdf)
+- [Hatlevik 2026 - Læringsstrategier og selvregulert læring (PDF)](forelesninger/Felles-Uke-38-Hatlevik-2026-L%C3%A6ringsstrategier-og-selvregulert-l%C3%A6ring.pdf)

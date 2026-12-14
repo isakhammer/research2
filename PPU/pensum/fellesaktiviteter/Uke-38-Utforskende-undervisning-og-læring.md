@@ -50,5 +50,5 @@ Her er noen lesetips for deg som vil grave dypere. Kommentarene til litteraturen
 
 ## Lokalt lagrede filer
 
-- [Werler 2026 - Utforskende læringsformer i skolen - Forelesning (PDF)](forelesninger/Werler-2026-Utforskende-l%C3%A6ringsformer-i-skolen-Forelesning.pdf)
+- [Werler 2026 - Utforskende læringsformer i skolen - Forelesning (PDF)](forelesninger/Felles-Uke-38-Werler-2026-Utforskende-l%C3%A6ringsformer-i-skolen-Forelesning.pdf)
 - [Werler - Utforskende læringsformer i skolen - Studentmanus (PDF)](litteratur/Werler-Utforskende-l%C3%A6ringsformer-i-skolen-Studentmanus.pdf)

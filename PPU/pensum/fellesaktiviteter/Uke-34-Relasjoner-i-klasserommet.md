@@ -30,4 +30,4 @@ Referansene er ført med opplysningene fra forelesningsbeskrivelsen og er ikke f
 
 ## Lokalt lagrede filer
 
-- [Vasbø 2026 - Relasjonsarbeid i skolen - Lærerens rolle og ansvar (PDF)](forelesninger/Vasb%C3%B8-2026-Relasjonsarbeid-i-skolen-L%C3%A6rerens-rolle-og-ansvar.pdf)
+- [Vasbø 2026 - Relasjonsarbeid i skolen - Lærerens rolle og ansvar (PDF)](forelesninger/Felles-Uke-34-Vasb%C3%B8-2026-Relasjonsarbeid-i-skolen-L%C3%A6rerens-rolle-og-ansvar.pdf)

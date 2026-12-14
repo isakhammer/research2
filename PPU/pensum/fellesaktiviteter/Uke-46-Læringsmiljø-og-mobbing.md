@@ -80,9 +80,9 @@ Canvas-lenkene er beholdt. Nedlastede PDF-versjoner er lenket nedenfor.
 
 ## Lokalt lagrede filer
 
-- [Werler 2026 - Læringsmiljø og mobbing - Del 1 - Hva er mobbing (PDF)](forelesninger/Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-1-Hva-er-mobbing.pdf)
-- [Werler 2026 - Læringsmiljø og mobbing - Del 2 - Hvordan oppstår mobbing (PDF)](forelesninger/Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-2-Hvordan-oppst%C3%A5r-mobbing.pdf)
-- [Werler 2026 - Læringsmiljø og mobbing - Del 3 - Aktivitetsplikten (PDF)](forelesninger/Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-3-Aktivitetsplikten.pdf)
-- [Werler 2026 - Læringsmiljø og mobbing - Del 4 - Forebygge og redusere (PDF)](forelesninger/Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-4-Forebygge-og-redusere.pdf)
-- [Werler 2026 - Læringsmiljø og mobbing - Del 5 - Praktiske anbefalinger (PDF)](forelesninger/Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-5-Praktiske-anbefalinger.pdf)
+- [Werler 2026 - Læringsmiljø og mobbing - Del 1 - Hva er mobbing (PDF)](forelesninger/Felles-Seminar-9-Uke-46-Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-1-Hva-er-mobbing.pdf)
+- [Werler 2026 - Læringsmiljø og mobbing - Del 2 - Hvordan oppstår mobbing (PDF)](forelesninger/Felles-Seminar-9-Uke-46-Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-2-Hvordan-oppst%C3%A5r-mobbing.pdf)
+- [Werler 2026 - Læringsmiljø og mobbing - Del 3 - Aktivitetsplikten (PDF)](forelesninger/Felles-Seminar-9-Uke-46-Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-3-Aktivitetsplikten.pdf)
+- [Werler 2026 - Læringsmiljø og mobbing - Del 4 - Forebygge og redusere (PDF)](forelesninger/Felles-Seminar-9-Uke-46-Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-4-Forebygge-og-redusere.pdf)
+- [Werler 2026 - Læringsmiljø og mobbing - Del 5 - Praktiske anbefalinger (PDF)](forelesninger/Felles-Seminar-9-Uke-46-Werler-2026-L%C3%A6ringsmilj%C3%B8-og-mobbing-Del-5-Praktiske-anbefalinger.pdf)
 - [Werler 2026 - Mobbing som sosial prosess - Oppsummeringstekst (PDF)](litteratur/Werler-2026-Mobbing-som-sosial-prosess-Oppsummeringstekst.pdf)

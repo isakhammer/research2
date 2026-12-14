@@ -1,0 +1,42 @@
+\section*{Deloppgave 1: Et tre for observasjon og analyse}
+Velg én konkret sekvens. Følg den grenen som best forklarer hva læreren gjør og hvordan elevene svarer. Tallene ved hver gren viser lysbilder i forelesningen.
+
+\medskip
+\begingroup
+\newcommand{\observasjonsgren}[4]{%
+  \node[anchor=north west,inner sep=0pt,text width=.88\linewidth] (gren) at (1,#1)
+    {\textbf{\large #2}\par\smallskip #3\par\smallskip{\footnotesize\itshape #4}};
+  \draw[black!55] (0.25,#1) -- ++(0,-.15) -- ++(.60,0);}
+\begin{tikzpicture}
+  \node[anchor=west,draw,rounded corners,inner sep=5pt] at (0,0)
+    {\bfseries Hva gjør læreren for å legge til rette for læring?};
+  \draw[black!55] (.25,-.30) -- (.25,-18.50);
+  \observasjonsgren{-.65}{1. Læreren organiserer arbeidet}{
+    \textbf{Faser og konsolidering.} Hva får elevene hente fram i starten, prøve underveis og sette ord på mot slutten?\\
+    \textbf{Individuelt, gruppe, plenum (IGP).} Følg ett elevforslag fra parsamtalen inn i plenum. Hva gjør læreren med forslaget der?}
+    {Korbøl, Undervisningsplanlegging, 9, 27 og 34. Furberg, fellesseminar~7, Gode klasseromssamtaler, 48.}
+  \observasjonsgren{-3.65}{2. Læreren spør, og elevene svarer}{
+    \textbf{Initiativ, respons, oppfølging (IRF).} Gjengi tre replikker. Ber oppfølgingen eleven begrunne svaret, eller går læreren videre?\\
+    \textbf{Mortimer og Scott.} Hvem tar ordet (interaktivitet), og hvilke forklaringer blir undersøkt (dialogisk eller autoritativ tilnærming)?\\
+    \textbf{Mercers samtaleformer.} Se etter om elever slutter seg til forslag, avviser dem eller undersøker hverandres begrunnelser.}
+    {Furberg, fellesseminar~7, Gode klasseromssamtaler, 15--22, 33--36 og 38--42.}
+  \observasjonsgren{-7.05}{3. En elev står fast eller endrer forklaring}{
+    \textbf{Vygotskij og stillasbygging.} Hva får eleven til alene? Hvilket hint gir læreren eller en medelev, og hva gjør eleven deretter?\\
+    \textbf{Piaget: assimilasjon og akkommodasjon.} Sammenlign elevens første og senere forklaring. Passer den nye erfaringen inn, eller ser du tegn til at eleven endrer forståelsen?}
+    {Werler, fellesseminar~4, Perspektiver på læring, 20--23 og 26--29.}
+  \observasjonsgren{-10.05}{4. Læreren leder klassen gjennom en overgang eller uro}{
+    \textbf{Strukturperspektivet.} Hva skjer med arbeidet når læreren tydeliggjør tid, oppgave eller roller? \textbf{Kulturperspektivet.} Hvordan påvirker responsen hvem som tør å bidra? \textbf{Læringsperspektivet.} Hvordan hjelper læreren elevene tilbake til det faglige problemet?}
+    {Granlund (2026), fellesseminar~2, Klasseledelse, 6, 8--9, 12 og 19--20.}
+  \observasjonsgren{-12.70}{5. En elev velger, prøver på nytt eller trekker seg}{
+    \textbf{Selvbestemmelse.} Får eleven valg, støtte til å mestre eller en rolle i fellesskapet? \textbf{Mestringsforventning.} Sier eleven noe om hva hen tror hen kan klare? \textbf{Attribusjon.} Hva oppgir eleven selv som grunn til at forsøket lyktes eller mislyktes?}
+    {Hatlevik (2026), fellesseminar~5, Motivasjon, 12--18 og 30--32.}
+  \observasjonsgren{-15.45}{6. Elevene setter ord på et naturfenomen}{
+    \textbf{Hverdagsforestillinger og fagspråk.} Noter elevens ord og lærerens neste spørsmål. Hvordan bruker eleven fagbegrepet i sin neste forklaring?\\
+    \textbf{Spørsmålsstrategier (Chin).} Ber læreren eleven huske et ord, foreslå en mekanisme eller utdype en forklaring?}
+    {Teig, Begrepslæring og klasseromssamtale, PDF-s. 6--14 (fagspråk) og 26--30 (spørsmålsstrategier).}
+  \observasjonsgren{-18.35}{7. Elevene undersøker eller argumenterer}{
+    \textbf{Utforskende arbeid.} Hvem formulerer spørsmålet, velger metode og tolker resultatene? Hvilken støtte gir læreren underveis?\\
+    \textbf{Påstand, belegg og begrunnelse (CER).} Bruker eleven en observasjon som belegg? Hvordan forklarer eleven at belegget støtter påstanden?}
+    {Teig, naturfagseminar~4, Utforskende arbeidsmåter, 9--21, og naturfagseminar~10, Argumentasjon og kritisk tenkning i naturfag, 9--14.}
+\end{tikzpicture}
+\endgroup

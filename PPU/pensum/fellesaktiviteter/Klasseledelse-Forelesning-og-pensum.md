@@ -40,5 +40,5 @@ Canvas-lenkene er beholdt. Nedlastede PDF-versjoner er lenket nedenfor.
 
 ## Lokalt lagrede filer
 
-- [Granlund 2026 - Klasseledelse (PDF)](forelesninger/Granlund-2026-Klasseledelse.pdf)
+- [Granlund 2026 - Klasseledelse (PDF)](forelesninger/Felles-Seminar-2-Granlund-2026-Klasseledelse.pdf)
 - [Strukturerte samtaler - Krukkemetoden og andre arbeidsmetoder (PDF)](arbeidsark/Strukturerte-samtaler-Krukkemetoden-og-andre-arbeidsmetoder.pdf)

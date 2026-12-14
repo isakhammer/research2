@@ -1,0 +1,36 @@
+\contentsline {section}{\numberline {1}Læringsteori}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Vygotskijs sosiokulturelle læringssyn}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Nærmeste utviklingssone}{2}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Stillasbygging}{2}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Piagets konstruktivisme}{2}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Assimilasjon, akkommodasjon og likevekt}{2}{subsection.1.5}%
+\contentsline {section}{\numberline {2}Perspektiver på læring}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Modellering}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Forkunnskaper og begrepslæring}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Samarbeidslæring}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Læringsstrategier og selvregulering}{2}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Dybdelæring og overføring}{2}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Klasseledelse og læringsmiljø}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Strukturperspektivet}{2}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Relasjoner og klassekultur}{2}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Fag- og læringsperspektivet}{2}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Elevsentrert undervisning og sosial posisjonering}{2}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Organisering av undervisning}{2}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Tilegnelse, utprøving og konsolidering (TUK)}{2}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Faglig, emosjonell og organisatorisk støtte}{2}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Klasseromsdialoger}{3}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Helklassedialog, gruppedialog og IGP}{3}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Dialogisk undervisning og samtaletrekk}{3}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Akkumulerende, disputerende og utforskende samtale}{3}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Motivasjon}{3}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Mestringsforventning, verdi og kostnad}{3}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Selvbestemmelse, kompetanse og tilhørighet}{3}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Indre motivasjon og autonom eller kontrollert ytre motivasjon}{3}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Attribusjon og lært hjelpeløshet}{3}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Målorientering og forsvar av selvbilde}{3}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Profesjonsfaglig digital kompetanse}{3}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Primære og sekundære skoletekster}{3}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Digitale kilder, KI og lærerrollen}{3}{subsection.7.2}%
+\contentsline {section}{\numberline {8}Matematikk}{3}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Instrumentell og relasjonell forståelse}{3}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Pólyas problemløsingsstrategi}{3}{subsection.8.2}%

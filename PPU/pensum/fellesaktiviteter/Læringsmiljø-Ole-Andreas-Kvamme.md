@@ -46,4 +46,4 @@ Navn og tittel er bevart slik de står i beskjeden og må kontrolleres før refe
 
 ## Lokalt lagrede filer
 
-- [Kvamme - Læringsmiljø i et pedagogisk og fagdidaktisk perspektiv (PDF)](forelesninger/Kvamme-L%C3%A6ringsmilj%C3%B8-i-et-pedagogisk-og-fagdidaktisk-perspektiv.pdf)
+- [Kvamme - Læringsmiljø i et pedagogisk og fagdidaktisk perspektiv (PDF)](forelesninger/Felles-Seminar-8-Kvamme-L%C3%A6ringsmilj%C3%B8-i-et-pedagogisk-og-fagdidaktisk-perspektiv.pdf)

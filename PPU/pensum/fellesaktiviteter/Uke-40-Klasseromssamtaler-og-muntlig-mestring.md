@@ -119,6 +119,6 @@ Gå til forskningsprosjektet Muntlig mestring
 
 ## Lokalt lagrede filer
 
-- [Furberg - Gode klasseromssamtaler, samarbeid og deltakelse (PDF)](forelesninger/Furberg-Gode-klasseromssamtaler%2C-samarbeid-og-deltakelse.pdf)
+- [Furberg - Gode klasseromssamtaler, samarbeid og deltakelse (PDF)](forelesninger/Felles-Seminar-7-Uke-40-Furberg-Gode-klasseromssamtaler%2C-samarbeid-og-deltakelse.pdf)
 - [Mortimer og Scott 2003 - Capturing and characterizing the talk of school science (PDF)](litteratur/Mortimer-og-Scott-2003-Capturing-and-characterizing-the-talk-of-school-science.pdf)
-- [Klette 2025 - Samtaler som undervisningsverktøy (PDF)](forelesninger/Klette-2025-Samtaler-som-undervisningsverkt%C3%B8y.pdf)
+- [Klette 2025 - Samtaler som undervisningsverktøy (PDF)](forelesninger/Felles-Seminar-7-Uke-40-Klette-2025-Samtaler-som-undervisningsverkt%C3%B8y.pdf)
