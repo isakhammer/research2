@@ -2,10 +2,18 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern,multicol}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
 \usepackage[margin=16mm]{geometry}
 \usepackage[hidelinks]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\columnsep}{10mm}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-8pt}{3pt}{\normalfont\bfseries\fontsize{12}{14}\selectfont}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-5pt}{1pt}{\normalfont\bfseries\fontsize{10.5}{12}\selectfont}}
+\makeatother
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Begrepshefte til videocaseeksamen}\par
@@ -24,11 +32,23 @@
 \subsection{Piagets konstruktivisme} Eleven tolker nye erfaringer gjennom kognitive skjemaer og kan endre skjemaene når erfaringene utfordrer dem. En elev som tror at alle metaller synker, må undersøke hvordan en stålbåt kan flyte.\\{\footnotesize\itshape Forelesning: Werler, fellesseminar~4, Perspektiver på læring, 20–23}
 \subsection{Assimilasjon, akkommodasjon og likevekt} Ved assimilasjon passer en erfaring inn i et eksisterende skjema, mens akkommodasjon innebærer å endre skjemaet slik at erfaringen gir mening. Eleven gjenkjenner is som vann, men må utvide vannbegrepet sitt når det også skal omfatte usynlig vanndamp.\\{\footnotesize\itshape Forelesning: Werler, fellesseminar~4, Perspektiver på læring, 22}
 \section{Perspektiver på læring}\label{ord1}
+\subsection{Fire læringsperspektiver}
+Se \hyperref[perspektivtabell]{figur~\ref*{perspektivtabell}} på side~\pageref{perspektivtabell}.
+\begin{itemize}
+\item \textbf{Behavioristisk.} Læring viser seg som en endring i atferd, og forsterkning øker sjansen for at eleven gjentar en handling. En elev får ros for å føre måleenhet og gjør det oftere i de neste forsøkene.\par
+{\footnotesize\itshape Werler, fellesseminar~4, Perspektiver på læring, lysbilde~8--11.}
+\item \textbf{Kognitivistisk (Ausubel).} Meningsfull læring skjer når eleven knytter ny kunnskap til det hun allerede forstår. Læreren tar utgangspunkt i dugg på briller når hun forklarer kondensasjon.\par
+{\footnotesize\itshape Om forkunnskaper: Werler, fellesseminar~4, Perspektiver på læring, lysbilde~31.}
+\item \textbf{Konstruktivistisk (Piaget).} Eleven bygger forståelse ved å tolke nye erfaringer i lys av det hun vet, og kan endre forståelsen når erfaringen utfordrer den. En elev som tror at vann siver gjennom glasset, revurderer forklaringen når det også dannes dråper utenpå en kald metallboks.\par
+{\footnotesize\itshape Werler, fellesseminar~4, Perspektiver på læring, lysbilde~20--23.}
+\item \textbf{Sosiokulturelt (Vygotskij).} Eleven utvikler forståelse gjennom samspill og bruk av språk og faglige redskaper. En elev bruker medelevens spørsmål og temperaturgrafen til å forklare hvorfor temperaturen holder seg stabil mens vannet koker.\par
+{\footnotesize\itshape Werler, fellesseminar~4, Perspektiver på læring, lysbilde~26--29.}
+\end{itemize}
 \subsection{Modellering} Læreren viser en framgangsmåte og setter ord på valgene underveis. Hun tenker høyt mens hun velger akser til en graf.\\{\footnotesize\itshape Forelesning: }
 \subsection{Forkunnskaper og begrepslæring} Elevene utvikler begreper ved å knytte faglige forklaringer til det de allerede vet. Læreren ber dem forklare dugg før klassen arbeider med kondensasjon.\\{\footnotesize\itshape Forelesning: Teig, naturfagseminar~7, Begrepslæring og klasseromssamtale, 6–14}
 \subsection{Samarbeidslæring} Elevene bruker hverandres bidrag for å løse en faglig oppgave. To elever sammenligner forklaringer og lager en felles modell.\\{\footnotesize\itshape Forelesning: }
 \subsection{Læringsstrategier og selvregulering} En strategi er en framgangsmåte for læring, og selvregulering innebærer å planlegge, følge med på og justere eget arbeid. En elev tester seg selv og øver videre på begrepene hun strever med.\\{\footnotesize\itshape Forelesning: }
-\subsection{Dybdelæring og overføring} Eleven ser sammenhenger og bruker forståelsen i nye situasjoner. Etter å ha forklart dugg på et glass forklarer eleven også hvorfor brillene dugger.\\{\footnotesize\itshape Forelesning: }
+\subsection{Dybdelæring og overføring} Eleven ser sammenhenger og bruker forståelsen i nye situasjoner. Etter å ha forklart dugg på et glass forklarer eleven også hvorfor brillene dugger.\\{\footnotesize\itshape Kilde: \href{https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/}{Utdanningsdirektoratet, Dybdelæring}}
 \section{Klasseledelse og læringsmiljø}\label{ord2}
 \subsection{Strukturperspektivet} Tydelige rammer hjelper elevene å orientere seg i arbeidet. Læreren fordeler roller og avklarer tidsbruk før forsøket.\\{\footnotesize\itshape Forelesning: Granlund, fellesseminar~2, Klasseledelse, 9 og 19}
 \subsection{Relasjoner og klassekultur} Relasjonsbygging handler om kontakten med eleven, mens kulturperspektivet retter blikket mot fellesskapets normer. Når læreren takker for et uventet svar og ber klassen undersøke det, kan hun gjøre det tryggere å delta.\\{\footnotesize\itshape Forelesning: Granlund, fellesseminar~2, Klasseledelse, 8–9}
@@ -57,19 +77,32 @@
 \clearpage
 \section{Naturfag}
 \subsection{Naturvitenskapens egenart (NOS)}
-NOS handler om hvordan naturvitenskapelig kunnskap utvikles, begrunnes og kan endres. Når klassen diskuterer hva et forsøk gir grunnlag for å hevde, arbeider elevene med NOS.
+Naturvitenskapens egenart (NOS) omfatter verdiene og grunnantakelsene som preger naturvitenskapen, hvordan forskere arbeider, og kulturen i forskerfellesskapet. Å forstå NOS innebærer å kunne forklare hvordan vitenskapelig kunnskap utvikles og begrunnes, hvilke begrensninger den har, og hva som skiller en vitenskapelig forklaring fra en personlig oppfatning.
 
-{\footnotesize\itshape Uggerud, naturfagseminar~5, Naturvitenskapens egenart og praktisk arbeid, lysbilde 5--6. Begrepene nedenfor følger lysbilde 8--9.}
+{\footnotesize\itshape Uggerud, naturfagseminar~5, lysbilde~6, etter AAAS (2001, s.~15) og Lederman (2013).}
 
-\begin{description}
-\item[Empiri og tolkning (8).] Observasjoner er grunnlag for å trekke slutninger om fenomener. Eleven ser bobler i væsken og foreslår at gassen er oksygen.
-\item[Teorier og lover (8).] En naturlov beskriver en regelmessighet, mens en teori forklarer fenomener. Gasslover beskriver sammenhenger mellom trykk, volum og temperatur, og partikkelteorien kan forklare dem.
-\item[Kreativitet (8).] Forskere bruker fantasi når de foreslår forklaringer og utformer undersøkelser. En elev finner på en måte å samle gassen på for å teste hva den består av.
-\item[Teoriladning (8).] Forkunnskaper og forventninger påvirker hvordan observasjoner tolkes. To elever ser de samme boblene og foreslår henholdsvis koking og kjemisk reaksjon.
-\item[Sosial og kulturell kontekst (9).] Samfunnets behov og prioriteringer påvirker hvilke spørsmål forskere undersøker. Et lokalsamfunn med forurenset drikkevann kan prioritere forskning på vannrensing.
-\item[Metodemangfold (9).] Naturvitenskapelige spørsmål undersøkes med ulike metoder. Forskere kan studere en innsjø gjennom både feltmålinger og laboratorieforsøk.
-\item[Tentativ kunnskap (9).] Ny evidens kan føre til at en etablert forklaring revideres. Når en gasstest gir et uventet resultat, må eleven vurdere oksygenforklaringen på nytt.
-\end{description}
+\paragraph{Tre blikk på samme forsøk}
+\begin{itemize}
+\item \textbf{1) Utforskende arbeidsmåter}\par
+Handler om hvordan elevene undersøker et spørsmål. De setter et glass med isvann ved siden av et romtemperert glass, sammenligner dem og foreslår hvor dråpene på utsiden kommer fra.
+\item \textbf{2) NOS}\par
+Blir et eksplisitt tema når læreren spør hva forsøket gir belegg for. Elevene så dråpene på glasset, mens forklaringen om at vanndamp fra lufta kondenserte, er en tolkning som de kan undersøke videre.
+\item \textbf{3) Dybdelæring}\par
+Innebærer at elevene over tid ser sammenhenger og kan bruke forståelsen i nye situasjoner. Når en elev senere forklarer hvorfor brillene dugger på vei inn fra kulda, bruker eleven kondensasjon til å forklare et nytt fenomen.
+\end{itemize}
+\textit{Med Piaget} kan forsøket gi anledning til akkommodasjon hvis eleven først tror vannet siver gjennom glasset, men endrer forklaring når det også dannes dugg på utsiden av en kald metallboks. \textit{Med Vygotskij} kan vi se etter stillasbygging når læreren spør «Hvor ellers har du sett dugg?» og eleven bruker hintet til å foreslå hvor vannet kommer fra. {\footnotesize\itshape (Werler, fellesseminar~4, lysbilde~22 og~28.)}
+
+{\footnotesize\itshape Hovedkilde for NOS-prinsippene: Uggerud, naturfagseminar~5, \textit{Naturvitenskapens egenart og praktisk arbeid}, lysbilde~8--9. For eksplisitt og reflektert NOS-undervisning, se lysbilde~13 og Lederman (2013). Se også \href{https://www.udir.no/laring-og-trivsel/lareplanverket/stotte/dybdelaring/}{Utdanningsdirektoratet, Dybdelæring} og LK20, overordnet del, pkt.~2.2.}
+
+\begin{itemize}
+\item \textbf{Empiri og tolkning.} Observasjoner er grunnlag for å trekke slutninger om fenomener. Eleven ser bobler i væsken og foreslår at gassen er oksygen.
+\item \textbf{Teorier og lover.} En naturlov beskriver en regelmessighet, mens en teori forklarer fenomener. Gasslover beskriver sammenhenger mellom trykk, volum og temperatur, og partikkelteorien kan forklare dem.
+\item \textbf{Kreativitet.} Forskere bruker fantasi når de foreslår forklaringer og utformer undersøkelser. En elev finner på en måte å samle gassen på for å teste hva den består av.
+\item \textbf{Teoriladning.} Forkunnskaper og forventninger påvirker hvordan observasjoner tolkes. To elever ser de samme boblene og foreslår henholdsvis koking og kjemisk reaksjon.
+\item \textbf{Sosial og kulturell kontekst.} Samfunnets behov og prioriteringer påvirker hvilke spørsmål forskere undersøker. Et lokalsamfunn med forurenset drikkevann kan prioritere forskning på vannrensing.
+\item \textbf{Metodemangfold.} Naturvitenskapelige spørsmål undersøkes med ulike metoder. Forskere kan studere en innsjø gjennom både feltmålinger og laboratorieforsøk.
+\item \textbf{Tentativ kunnskap.} Ny evidens kan føre til at en etablert forklaring revideres. Når en gasstest gir et uventet resultat, må eleven vurdere oksygenforklaringen på nytt.
+\end{itemize}
 
 \subsection{Naturfaglig dialog: Mortimer og Scott}
 Den interaktive dimensjonen handler om hvem som kommer til orde, og den dialogiske om hvilke ideer samtalen gir plass til. Tabellen viser fire måter å snakke om boblene på.
@@ -82,4 +115,29 @@ Den interaktive dimensjonen handler om hvem som kommer til orde, og den dialogis
 \end{tabular}
 \end{center}
 {\footnotesize\itshape Modellen etter Mortimer og Scott (2003), presentert av Teig, naturfagseminar~7, Begrepslæring og klasseromssamtale, PDF-s.~20--22, og Furberg, fellesseminar~7, Gode klasseromssamtaler, lysbilde~18--22.}
+\clearpage
+\begin{figure}[!ht]
+\renewcommand{\figurename}{Figur}
+\caption{Sammenligning av læringsperspektiver}
+\label{perspektivtabell}
+\medskip
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.55}
+\rowcolors{2}{black!9}{white}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.16\linewidth}*{5}{>{\raggedright\arraybackslash}X}}
+\hline
+\textbf{Perspektiv} & \textbf{Hva vektlegges?} & \textbf{Hva kan motivere?} & \textbf{Elevens rolle} & \textbf{Syn på kunnskap} & \textbf{Lærerens oppgave} \\
+\hline
+\textbf{Behavioristisk} & Observerbar atferd og konsekvensene av den & Forsterkning, for eksempel ros & Øver og responderer på tilbakemelding & Læring viser seg i det eleven gjør & Organisere øving og gi tydelig respons \\
+\textbf{Kognitivistisk}\par(Ausubel) & Forkunnskaper og mental bearbeiding & Oppdage sammenhenger i stoffet & Knytter nytt stoff til det hun vet & Kunnskap organiseres i mentale strukturer & Strukturere stoffet og koble det til forkunnskaper \\
+\textbf{Konstruktivistisk}\par(Piaget) & Kognitive skjemaer og erfaringer som utfordrer dem & Nysgjerrighet når noe bryter med forventningene & Prøver ut og reviderer forklaringer & Eleven bygger og omformer sin forståelse & Få fram forkunnskaper og utfordre elevenes forklaringer \\
+\textbf{Sosiokulturelt}\par(Vygotskij) & Samspill, språk og kulturelle redskaper & Deltakelse og mestring i fellesskap & Bruker andres bidrag og faglige redskaper & Kunnskap utvikles og deles gjennom deltakelse & Legge til rette for dialog og gi tilpasset støtte \\
+\hline
+\end{tabularx}
+\par\smallskip
+{\itshape Werler, fellesseminar~4, Perspektiver på læring, lysbilde~8--11, 20--23 og 26--31. Lysbilde~31 omtaler forkunnskaper.}
+\endgroup
+\end{figure}
 \end{document}
